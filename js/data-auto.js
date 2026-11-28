@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_tsfX2UiYwng",
+    "title": "【ワンパンマンＭＡＤ】 Re:make 【ONE OK ROCK】",
+    "author": "フーゴパンナコッタ",
+    "type": "single",
+    "genres": [
+      "ロック"
+    ],
+    "youtubeId": "tsfX2UiYwng",
+    "duration": "3:21",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（フーゴパンナコッタ）。",
+    "tags": [
+      "自動取得",
+      "I was King"
+    ],
+    "auto": true,
+    "anime": "I was King",
+    "reading": "I was King"
+  },
+  {
     "id": "auto_DOMKIMJPigY",
     "title": "【MAD】機動戦士ガンダム 鉄血のオルフェンズ「祝福」",
     "author": "コジコジ",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "黒子のバスケ",
     "reading": "くろこのばすけ"
-  },
-  {
-    "id": "auto_NLx7RIz9qEA",
-    "title": "【MAD/AMV】呪術廻戦×踊",
-    "author": "水",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "NLx7RIz9qEA",
-    "duration": "3:29",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（水）。",
-    "tags": [
-      "自動取得",
-      "呪術廻戦"
-    ],
-    "auto": true,
-    "anime": "呪術廻戦",
-    "reading": "じゅじゅつかいせん"
   }
 ];
 
