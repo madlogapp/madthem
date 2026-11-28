@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_DOMKIMJPigY",
+    "title": "【MAD】機動戦士ガンダム 鉄血のオルフェンズ「祝福」",
+    "author": "コジコジ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "DOMKIMJPigY",
+    "duration": "1:30",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（コジコジ）。",
+    "tags": [
+      "自動取得",
+      "機動戦士ガンダム 鉄血のオルフェンズ"
+    ],
+    "auto": true,
+    "anime": "機動戦士ガンダム 鉄血のオルフェンズ",
+    "reading": "きどうせんしがんだむ てっけつのおるふぇんず"
+  },
+  {
     "id": "auto_Hvetqa3n2UA",
     "title": "【MAD】鬼滅の刃 ×「色は匂へど散りぬるを」",
     "author": "蒼空エース",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "呪術廻戦",
     "reading": "じゅじゅつかいせん"
-  },
-  {
-    "id": "auto_YPALuW1rMuE",
-    "title": "One Last Kiss | Evangelion AMV 3.0(Final)",
-    "author": "テイク / take",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "YPALuW1rMuE",
-    "duration": "4:14",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（テイク / take）。",
-    "tags": [
-      "自動取得",
-      "宇宙戦艦ヤマト・完結編"
-    ],
-    "auto": true,
-    "anime": "宇宙戦艦ヤマト・完結編",
-    "reading": "うちゅうせんかんやまと・かんけつへん"
   }
 ];
 
