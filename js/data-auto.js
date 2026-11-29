@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_9wski3FpHfs",
+    "title": "【MAD/AMV】鬼滅の刃/Home",
+    "author": "ZEAL≫≪RIOT",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "9wski3FpHfs",
+    "duration": "3:59",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（ZEAL≫≪RIOT）。",
+    "tags": [
+      "自動取得",
+      "鬼滅の刃"
+    ],
+    "auto": true,
+    "anime": "鬼滅の刃",
+    "reading": "おにほろのは"
+  },
+  {
     "id": "auto_zXx-cgh4ZHs",
     "title": "[MAD]僕のヒーローアカデミア「自由に捕らわれる」",
     "author": "りさこ",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "薫る花は凛と咲く",
     "reading": "かおるはなはりんとさく"
-  },
-  {
-    "id": "auto_ufPGmNn2O50",
-    "title": "【四月は君の嘘】聞き始め【MAD】",
-    "author": "seki951",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "ufPGmNn2O50",
-    "duration": "1:25",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（seki951）。",
-    "tags": [
-      "自動取得",
-      "四月は君の嘘"
-    ],
-    "auto": true,
-    "anime": "四月は君の嘘",
-    "reading": "しがつはくんのうそ"
   }
 ];
 
