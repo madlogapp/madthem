@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_EMc9D1OlB6w",
+    "title": "【MAD】ハルジオン×言の葉の庭【YOASOBI】",
+    "author": "るいるいいるるい",
+    "type": "single",
+    "genres": [
+      "J-POP"
+    ],
+    "youtubeId": "EMc9D1OlB6w",
+    "duration": "3:15",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（るいるいいるるい）。",
+    "tags": [
+      "自動取得",
+      "ハルジオン"
+    ],
+    "auto": true,
+    "anime": "ハルジオン",
+    "reading": "はるじおん"
+  },
+  {
     "id": "auto_9wski3FpHfs",
     "title": "【MAD/AMV】鬼滅の刃/Home",
     "author": "ZEAL≫≪RIOT",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "機動戦士ガンダム 鉄血のオルフェンズ",
     "reading": "きどうせんしがんだむ てっけつのおるふぇんず"
-  },
-  {
-    "id": "auto_6J8Q-yPEZwM",
-    "title": "【MAD/AMV】勿忘 【薫る花は凛と咲く】 【TVアニメ1期完結記念】",
-    "author": "トリッピー",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "6J8Q-yPEZwM",
-    "duration": "4:18",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（トリッピー）。",
-    "tags": [
-      "自動取得",
-      "薫る花は凛と咲く"
-    ],
-    "auto": true,
-    "anime": "薫る花は凛と咲く",
-    "reading": "かおるはなはりんとさく"
   }
 ];
 
