@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_zXx-cgh4ZHs",
+    "title": "[MAD]僕のヒーローアカデミア「自由に捕らわれる」",
+    "author": "りさこ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "zXx-cgh4ZHs",
+    "duration": "5:38",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（りさこ）。",
+    "tags": [
+      "自動取得",
+      "僕のヒーローアカデミア"
+    ],
+    "auto": true,
+    "anime": "僕のヒーローアカデミア",
+    "reading": "ぼくのひーろーあかでみあ"
+  },
+  {
     "id": "auto_tsfX2UiYwng",
     "title": "【ワンパンマンＭＡＤ】 Re:make 【ONE OK ROCK】",
     "author": "フーゴパンナコッタ",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "四月は君の嘘",
     "reading": "しがつはくんのうそ"
-  },
-  {
-    "id": "auto_Hn8wzJqNeYk",
-    "title": "黒子のバスケMAD(六兆年と一夜物語)",
-    "author": "彪斉藤",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "Hn8wzJqNeYk",
-    "duration": "3:36",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（彪斉藤）。",
-    "tags": [
-      "自動取得",
-      "黒子のバスケ"
-    ],
-    "auto": true,
-    "anime": "黒子のバスケ",
-    "reading": "くろこのばすけ"
   }
 ];
 
