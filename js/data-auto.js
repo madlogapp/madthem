@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_r1cwKvNAf4o",
+    "title": "【MAD】 Fate Series『空は高く風は歌う / Sora wa Takaku Kaze wa Utau』",
+    "author": "Ash",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "r1cwKvNAf4o",
+    "duration": "4:28",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Ash）。",
+    "tags": [
+      "自動取得",
+      "運命"
+    ],
+    "auto": true,
+    "anime": "運命",
+    "reading": "うんめい"
+  },
+  {
     "id": "auto_Cd1UJEhUZVQ",
     "title": "【ブルーロック】MAD/AMV モンストロ/Ado",
     "author": "Kuruneha",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "【推しの子】",
     "reading": "【おしのこ】"
-  },
-  {
-    "id": "auto_kfFDk0346eg",
-    "title": "【鉄血のオルフェンズ】AMV MAD  覚醒 / バルバトス : A WAKENING BARBATOS 【Mobile Suit Gundam : Iron-Blooded Orphans】",
-    "author": "ユリゴ劇場",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "kfFDk0346eg",
-    "duration": "3:54",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（ユリゴ劇場）。",
-    "tags": [
-      "自動取得",
-      "機動戦士ガンダム 鉄血のオルフェンズ"
-    ],
-    "auto": true,
-    "anime": "機動戦士ガンダム 鉄血のオルフェンズ",
-    "reading": "きどうせんしがんだむ てっけつのおるふぇんず"
   }
 ];
 
