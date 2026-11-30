@@ -2,6 +2,29 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_Cd1UJEhUZVQ",
+    "title": "【ブルーロック】MAD/AMV モンストロ/Ado",
+    "author": "Kuruneha",
+    "type": "single",
+    "genres": [
+      "J-POP",
+      "ロック"
+    ],
+    "youtubeId": "Cd1UJEhUZVQ",
+    "duration": "3:10",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Kuruneha）。",
+    "tags": [
+      "自動取得",
+      "ブルーロック"
+    ],
+    "auto": true,
+    "anime": "ブルーロック",
+    "reading": "ぶるーろっく"
+  },
+  {
     "id": "auto_EMc9D1OlB6w",
     "title": "【MAD】ハルジオン×言の葉の庭【YOASOBI】",
     "author": "るいるいいるるい",
@@ -21974,28 +21997,6 @@ const MAD_AUTO = [
     "hot": true,
     "recommended": false,
     "description": "YouTubeから自動取得したアニメMAD（ユリゴ劇場）。",
-    "tags": [
-      "自動取得",
-      "機動戦士ガンダム 鉄血のオルフェンズ"
-    ],
-    "auto": true,
-    "anime": "機動戦士ガンダム 鉄血のオルフェンズ",
-    "reading": "きどうせんしがんだむ てっけつのおるふぇんず"
-  },
-  {
-    "id": "auto_ureFY5sMfLE",
-    "title": "(MAD)鉄血のオルフェンズ×鋼鉄ノ鳥",
-    "author": "イオンプラズマ",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "ureFY5sMfLE",
-    "duration": "4:12",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（イオンプラズマ）。",
     "tags": [
       "自動取得",
       "機動戦士ガンダム 鉄血のオルフェンズ"
