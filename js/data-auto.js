@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_HjbJ6wJS9iY",
+    "title": "【MAD/AMV】鉄血のオルフェンズ【アンサイズニア】",
+    "author": "いちごサンショウウオ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "HjbJ6wJS9iY",
+    "duration": "3:37",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（いちごサンショウウオ）。",
+    "tags": [
+      "自動取得",
+      "機動戦士ガンダム 鉄血のオルフェンズ"
+    ],
+    "auto": true,
+    "anime": "機動戦士ガンダム 鉄血のオルフェンズ",
+    "reading": "きどうせんしがんだむ てっけつのおるふぇんず"
+  },
+  {
     "id": "auto_pbAjBa2GiU4",
     "title": "【手描きブルーロック】『III』　Karasu×Hiorhi【烏旅人/氷織羊】",
     "author": "ナマこ",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "PSYCHO-PASS サイコパス",
     "reading": "PSYCHO-PASS さいこぱす"
-  },
-  {
-    "id": "auto_4kIhBSzgbEQ",
-    "title": "アニメ『弱虫ペダル GRANDE ROAD（2期）』ノンクレジットOP／♪：「Determination」LASTGASP",
-    "author": "TOHO animation チャンネル",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "4kIhBSzgbEQ",
-    "duration": "1:31",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（TOHO animation チャンネル）。",
-    "tags": [
-      "自動取得",
-      "ブルーロック VS. U-20 JAPAN"
-    ],
-    "auto": true,
-    "anime": "ブルーロック VS. U-20 JAPAN",
-    "reading": "ぶるーろっく VS. U-20 JAPAN"
   }
 ];
 
