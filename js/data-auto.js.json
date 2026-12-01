@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_1gI66NsHjd4",
+    "title": "(low quality低画質)【MAD】 Steins;Gate x Hello,good-bye Opening (by rin)",
+    "author": "maplexman2",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "1gI66NsHjd4",
+    "duration": "1:58",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（maplexman2）。",
+    "tags": [
+      "自動取得",
+      "シュタインズ・ゲート"
+    ],
+    "auto": true,
+    "anime": "シュタインズ・ゲート",
+    "reading": "しゅたいんず・げーと"
+  },
+  {
     "id": "auto_r1cwKvNAf4o",
     "title": "【MAD】 Fate Series『空は高く風は歌う / Sora wa Takaku Kaze wa Utau』",
     "author": "Ash",
@@ -21980,27 +22002,5 @@
     "auto": true,
     "anime": "僕のヒーローアカデミア",
     "reading": "ぼくのひーろーあかでみあ"
-  },
-  {
-    "id": "auto_XJQj2MIW-Uw",
-    "title": "[MAD/AMV] Live Sound [Oshi no Ko] Serenade/natori 3rd Season ED 4K High Definition",
-    "author": "misasin",
-    "type": "single",
-    "genres": [
-      "J-POP"
-    ],
-    "youtubeId": "XJQj2MIW-Uw",
-    "duration": "3:39",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（misasin）。",
-    "tags": [
-      "自動取得",
-      "【推しの子】"
-    ],
-    "auto": true,
-    "anime": "【推しの子】",
-    "reading": "【おしのこ】"
   }
 ]
