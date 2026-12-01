@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_pbAjBa2GiU4",
+    "title": "【手描きブルーロック】『III』　Karasu×Hiorhi【烏旅人/氷織羊】",
+    "author": "ナマこ",
+    "type": "single",
+    "genres": [
+      "ロック"
+    ],
+    "youtubeId": "pbAjBa2GiU4",
+    "duration": "1:25",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（ナマこ）。",
+    "tags": [
+      "自動取得",
+      "鴉"
+    ],
+    "auto": true,
+    "anime": "鴉",
+    "reading": "からす"
+  },
+  {
     "id": "auto_1gI66NsHjd4",
     "title": "(low quality低画質)【MAD】 Steins;Gate x Hello,good-bye Opening (by rin)",
     "author": "maplexman2",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "ブルーロック VS. U-20 JAPAN",
     "reading": "ぶるーろっく VS. U-20 JAPAN"
-  },
-  {
-    "id": "auto_E5JO_mr16_Y",
-    "title": "【MAD】僕のヒーローアカデミア/右肩の蝶full ver.",
-    "author": "I 9 3",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "E5JO_mr16_Y",
-    "duration": "4:16",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（I 9 3）。",
-    "tags": [
-      "自動取得",
-      "僕のヒーローアカデミア"
-    ],
-    "auto": true,
-    "anime": "僕のヒーローアカデミア",
-    "reading": "ぼくのひーろーあかでみあ"
   }
 ];
 
