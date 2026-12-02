@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_Kstd4OmejX8",
+    "title": "【MAD】サマーウォーズ／BADTRIP",
+    "author": "生成祐太",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "Kstd4OmejX8",
+    "duration": "4:07",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（生成祐太）。",
+    "tags": [
+      "自動取得",
+      "サマーウォーズ"
+    ],
+    "auto": true,
+    "anime": "サマーウォーズ",
+    "reading": "さまーうぉーず"
+  },
+  {
     "id": "auto_HjbJ6wJS9iY",
     "title": "【MAD/AMV】鉄血のオルフェンズ【アンサイズニア】",
     "author": "いちごサンショウウオ",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "呪術廻戦",
     "reading": "じゅじゅつかいせん"
-  },
-  {
-    "id": "auto_Uj4Yx36x3yU",
-    "title": "【MAD】PSYCHO-PASS【ロキ】",
-    "author": "しづか",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "Uj4Yx36x3yU",
-    "duration": "3:51",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（しづか）。",
-    "tags": [
-      "自動取得",
-      "PSYCHO-PASS サイコパス"
-    ],
-    "auto": true,
-    "anime": "PSYCHO-PASS サイコパス",
-    "reading": "PSYCHO-PASS さいこぱす"
   }
 ];
 
