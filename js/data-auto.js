@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_3bY2xx0882Y",
+    "title": "薬屋のひとりごと　MAD",
+    "author": "名無しのポチ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "3bY2xx0882Y",
+    "duration": "1:33",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（名無しのポチ）。",
+    "tags": [
+      "自動取得",
+      "薬屋のひとりごと"
+    ],
+    "auto": true,
+    "anime": "薬屋のひとりごと",
+    "reading": "くすりやのひとりごと"
+  },
+  {
     "id": "auto_Kstd4OmejX8",
     "title": "【MAD】サマーウォーズ／BADTRIP",
     "author": "生成祐太",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "機動戦士ガンダム 鉄血のオルフェンズ",
     "reading": "きどうせんしがんだむ てっけつのおるふぇんず"
-  },
-  {
-    "id": "auto_oB_eXLs1R2c",
-    "title": "【呪術廻戦】過去編 ブリキノダンス【MAD/AMV】",
-    "author": "アラタ",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "oB_eXLs1R2c",
-    "duration": "2:10",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（アラタ）。",
-    "tags": [
-      "自動取得",
-      "呪術廻戦"
-    ],
-    "auto": true,
-    "anime": "呪術廻戦",
-    "reading": "じゅじゅつかいせん"
   }
 ];
 
