@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_jzGfHMi8qT0",
+    "title": "【MAD】恋におちたら【ユーリ!!!】",
+    "author": "Mzk 247",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "jzGfHMi8qT0",
+    "duration": "4:33",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Mzk 247）。",
+    "tags": [
+      "自動取得",
+      "ユーリ!!! on ICE"
+    ],
+    "auto": true,
+    "anime": "ユーリ!!! on ICE",
+    "reading": "ゆーり!!! on ICE"
+  },
+  {
     "id": "auto_3bY2xx0882Y",
     "title": "薬屋のひとりごと　MAD",
     "author": "名無しのポチ",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "スパイ教室",
     "reading": "すぱいきょうしつ"
-  },
-  {
-    "id": "auto_1TXnrgTxEcE",
-    "title": "【MAD】鉄血のオルフェンズ×Möbius",
-    "author": "YUux",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "1TXnrgTxEcE",
-    "duration": "3:48",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（YUux）。",
-    "tags": [
-      "自動取得",
-      "機動戦士ガンダム 鉄血のオルフェンズ"
-    ],
-    "auto": true,
-    "anime": "機動戦士ガンダム 鉄血のオルフェンズ",
-    "reading": "きどうせんしがんだむ てっけつのおるふぇんず"
   }
 ];
 
