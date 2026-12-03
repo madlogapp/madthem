@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_96peYUTt3UQ",
+    "title": "【MAD】 俺ガイル × ハルカ 「由比ヶ浜」  【やはり俺の青春ラブコメはまちがっている】",
+    "author": "マロン",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "96peYUTt3UQ",
+    "duration": "4:01",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（マロン）。",
+    "tags": [
+      "自動取得",
+      "やはり俺の青春ラブコメはまちがっている。"
+    ],
+    "auto": true,
+    "anime": "やはり俺の青春ラブコメはまちがっている。",
+    "reading": "やはりおれのせいしゅんらぶこめはまちがっている。"
+  },
+  {
     "id": "auto_e-xBFuLG8Xc",
     "title": "[MAD] Fate/strange Fake - LAST STARDUST",
     "author": "상추",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "機動戦士ガンダム 鉄血のオルフェンズ",
     "reading": "きどうせんしがんだむ てっけつのおるふぇんず"
-  },
-  {
-    "id": "auto_KOQDvtxMNm4",
-    "title": "【MAD】ヴァイオレット・エヴァーガーデン 「だれかの心臓になれたなら」",
-    "author": "たなか",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "KOQDvtxMNm4",
-    "duration": "3:51",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（たなか）。",
-    "tags": [
-      "自動取得",
-      "ヴァイオレット・エヴァーガーデン"
-    ],
-    "auto": true,
-    "anime": "ヴァイオレット・エヴァーガーデン",
-    "reading": "ゔぁいおれっと・えゔぁーがーでん"
   }
 ];
 
