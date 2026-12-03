@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_e-xBFuLG8Xc",
+    "title": "[MAD] Fate/strange Fake - LAST STARDUST",
+    "author": "상추",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "e-xBFuLG8Xc",
+    "duration": "5:17",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（상추）。",
+    "tags": [
+      "自動取得",
+      "運命"
+    ],
+    "auto": true,
+    "anime": "運命",
+    "reading": "うんめい"
+  },
+  {
     "id": "auto_jzGfHMi8qT0",
     "title": "【MAD】恋におちたら【ユーリ!!!】",
     "author": "Mzk 247",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "ヴァイオレット・エヴァーガーデン",
     "reading": "ゔぁいおれっと・えゔぁーがーでん"
-  },
-  {
-    "id": "auto_MEPABwidQv0",
-    "title": "Spy x Family「AMV」Maria",
-    "author": "Anime AMV Tensai",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "MEPABwidQv0",
-    "duration": "3:26",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Anime AMV Tensai）。",
-    "tags": [
-      "自動取得",
-      "スパイ教室"
-    ],
-    "auto": true,
-    "anime": "スパイ教室",
-    "reading": "すぱいきょうしつ"
   }
 ];
 
