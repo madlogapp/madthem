@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_wx4Ry4lLntE",
+    "title": "【MAD/AMV】葬送のフリーレン「忘れじの言の葉 - ウォルピスカーター」(日本語CC字幕歌詞)",
+    "author": "A.T. TAKEMURA",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "wx4Ry4lLntE",
+    "duration": "4:02",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（A.T. TAKEMURA）。",
+    "tags": [
+      "自動取得",
+      "葬送のフリーレン"
+    ],
+    "auto": true,
+    "anime": "葬送のフリーレン",
+    "reading": "そうそうのふりーれん"
+  },
+  {
     "id": "auto_SJg0eUcuFaA",
     "title": "【MAD】危険な郁代【ぼっち・ざ・ろっく！】",
     "author": "瀬音ちゃんねる",
@@ -21980,27 +22002,5 @@
     "auto": true,
     "anime": "ポケットモンスター",
     "reading": "ぽけっともんすたー"
-  },
-  {
-    "id": "auto_SVu3h0zawv4",
-    "title": "Spy x family MAD : Let me treasure you~☆",
-    "author": "Dokja-ssi",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "SVu3h0zawv4",
-    "duration": "2:51",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Dokja-ssi）。",
-    "tags": [
-      "自動取得",
-      "スパイ教室"
-    ],
-    "auto": true,
-    "anime": "スパイ教室",
-    "reading": "すぱいきょうしつ"
   }
 ]
