@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_wQL3arBBeXo",
+    "title": "【MAD】鬼滅の刃×天ノ弱【漫画版】〜我妻善逸VS獪岳〜",
+    "author": "【MAD制作】ねつたろう",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "wQL3arBBeXo",
+    "duration": "3:09",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（【MAD制作】ねつたろう）。",
+    "tags": [
+      "自動取得",
+      "鬼滅の刃"
+    ],
+    "auto": true,
+    "anime": "鬼滅の刃",
+    "reading": "おにほろのは"
+  },
+  {
     "id": "auto_wx4Ry4lLntE",
     "title": "【MAD/AMV】葬送のフリーレン「忘れじの言の葉 - ウォルピスカーター」(日本語CC字幕歌詞)",
     "author": "A.T. TAKEMURA",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "やはり俺の青春ラブコメはまちがっている。",
     "reading": "やはりおれのせいしゅんらぶこめはまちがっている。"
-  },
-  {
-    "id": "auto_1azqPd0iRb0",
-    "title": "【MAD】ポケットモンスター×DAN DAN心魅かれてく",
-    "author": "もやし袋",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "1azqPd0iRb0",
-    "duration": "4:13",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（もやし袋）。",
-    "tags": [
-      "自動取得",
-      "ポケットモンスター"
-    ],
-    "auto": true,
-    "anime": "ポケットモンスター",
-    "reading": "ぽけっともんすたー"
   }
 ];
 
