@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_SJg0eUcuFaA",
+    "title": "【MAD】危険な郁代【ぼっち・ざ・ろっく！】",
+    "author": "瀬音ちゃんねる",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "SJg0eUcuFaA",
+    "duration": "1:03",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（瀬音ちゃんねる）。",
+    "tags": [
+      "自動取得",
+      "ぼっち・ざ・ろっく！"
+    ],
+    "auto": true,
+    "anime": "ぼっち・ざ・ろっく！",
+    "reading": "ぼっち・ざ・ろっく！"
+  },
+  {
     "id": "auto_96peYUTt3UQ",
     "title": "【MAD】 俺ガイル × ハルカ 「由比ヶ浜」  【やはり俺の青春ラブコメはまちがっている】",
     "author": "マロン",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "スパイ教室",
     "reading": "すぱいきょうしつ"
-  },
-  {
-    "id": "auto_HxT_gyuFLQ4",
-    "title": "【MAD】鉄血のオルフェンズ",
-    "author": "カツオ武士【MAD】",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "HxT_gyuFLQ4",
-    "duration": "2:31",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（カツオ武士【MAD】）。",
-    "tags": [
-      "自動取得",
-      "機動戦士ガンダム 鉄血のオルフェンズ"
-    ],
-    "auto": true,
-    "anime": "機動戦士ガンダム 鉄血のオルフェンズ",
-    "reading": "きどうせんしがんだむ てっけつのおるふぇんず"
   }
 ];
 
