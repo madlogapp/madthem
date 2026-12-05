@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_-a9eEY2Z-vA",
+    "title": "There's a Bocchi the Rock! × K-ON! Crossover?!",
+    "author": "Carlo's Sound Logs",
+    "type": "single",
+    "genres": [
+      "ロック"
+    ],
+    "youtubeId": "-a9eEY2Z-vA",
+    "duration": "3:47",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Carlo's Sound Logs）。",
+    "tags": [
+      "自動取得",
+      "ぼっち・ざ・ろっく！"
+    ],
+    "auto": true,
+    "anime": "ぼっち・ざ・ろっく！",
+    "reading": "ぼっち・ざ・ろっく！"
+  },
+  {
     "id": "auto_LqvK7jLEU6M",
     "title": "Howling - ASCA / TVアニメ『魔法科高校の劣等生 来訪者編』OP / The Irregular at Magic High School S2【Cover by YURURI】",
     "author": "ゆるりの音",
@@ -21980,27 +22002,5 @@
     "auto": true,
     "anime": "彼方のアストラ",
     "reading": "かなたのあすとら"
-  },
-  {
-    "id": "auto_DS90YGysFM8",
-    "title": "【MAD】言の葉の庭×flumpool/大切なものは君以外見当たらなくて",
-    "author": "La Sy",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "DS90YGysFM8",
-    "duration": "4:48",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（La Sy）。",
-    "tags": [
-      "自動取得",
-      "言の葉の庭"
-    ],
-    "auto": true,
-    "anime": "言の葉の庭",
-    "reading": "ことのはのにわ"
   }
 ]
