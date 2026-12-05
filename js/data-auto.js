@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_c0tfE-w_P1w",
+    "title": "Mrs. GREEN APPLE「クスシキ」アニメMV│TVアニメ『薬屋のひとりごと』第2期 第2クールOPテーマ",
+    "author": "TOHO animation チャンネル",
+    "type": "single",
+    "genres": [
+      "J-POP"
+    ],
+    "youtubeId": "c0tfE-w_P1w",
+    "duration": "3:07",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（TOHO animation チャンネル）。",
+    "tags": [
+      "自動取得",
+      "薬屋のひとりごと"
+    ],
+    "auto": true,
+    "anime": "薬屋のひとりごと",
+    "reading": "くすりやのひとりごと"
+  },
+  {
     "id": "auto_wQL3arBBeXo",
     "title": "【MAD】鬼滅の刃×天ノ弱【漫画版】〜我妻善逸VS獪岳〜",
     "author": "【MAD制作】ねつたろう",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "ソードアート・オンライン",
     "reading": "そーどあーと・おんらいん"
-  },
-  {
-    "id": "auto_Y_hzEOlJ3MU",
-    "title": "【MAD】俺ガイル×点描の唄",
-    "author": "こみもね🍦",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "Y_hzEOlJ3MU",
-    "duration": "4:54",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（こみもね🍦）。",
-    "tags": [
-      "自動取得",
-      "やはり俺の青春ラブコメはまちがっている。"
-    ],
-    "auto": true,
-    "anime": "やはり俺の青春ラブコメはまちがっている。",
-    "reading": "やはりおれのせいしゅんらぶこめはまちがっている。"
   }
 ];
 
