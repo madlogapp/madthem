@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_LqvK7jLEU6M",
+    "title": "Howling - ASCA / TVアニメ『魔法科高校の劣等生 来訪者編』OP / The Irregular at Magic High School S2【Cover by YURURI】",
+    "author": "ゆるりの音",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "LqvK7jLEU6M",
+    "duration": "1:01",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（ゆるりの音）。",
+    "tags": [
+      "自動取得",
+      "魔法科高校の劣等生 来訪者編"
+    ],
+    "auto": true,
+    "anime": "魔法科高校の劣等生 来訪者編",
+    "reading": "まほうかこうこうのれっとうせい らいほうしゃへん"
+  },
+  {
     "id": "auto_c0tfE-w_P1w",
     "title": "Mrs. GREEN APPLE「クスシキ」アニメMV│TVアニメ『薬屋のひとりごと』第2期 第2クールOPテーマ",
     "author": "TOHO animation チャンネル",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "言の葉の庭",
     "reading": "ことのはのにわ"
-  },
-  {
-    "id": "auto_FDhtOUoSEgg",
-    "title": "【SAO/MAD】ソードアート・オンライン  【空色デイズ / グレンラガンOP】",
-    "author": "旧竹まゆ",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "FDhtOUoSEgg",
-    "duration": "4:06",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（旧竹まゆ）。",
-    "tags": [
-      "自動取得",
-      "ソードアート・オンライン"
-    ],
-    "auto": true,
-    "anime": "ソードアート・オンライン",
-    "reading": "そーどあーと・おんらいん"
   }
 ];
 
