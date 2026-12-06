@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_zphlj3rzJoM",
+    "title": "アニメ『デート・ア・ライブF Last Date』ティザーPV",
+    "author": "KADOKAWAanime",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "zphlj3rzJoM",
+    "duration": "1:08",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（KADOKAWAanime）。",
+    "tags": [
+      "自動取得",
+      "デート・ア・ライブF Last Date"
+    ],
+    "auto": true,
+    "anime": "デート・ア・ライブF Last Date",
+    "reading": "でーと・あ・らいぶF Last Date"
+  },
+  {
     "id": "auto_-a9eEY2Z-vA",
     "title": "There's a Bocchi the Rock! × K-ON! Crossover?!",
     "author": "Carlo's Sound Logs",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "僕のヒーローアカデミア",
     "reading": "ぼくのひーろーあかでみあ"
-  },
-  {
-    "id": "auto_sQhNnXjdqBA",
-    "title": "アニメ『彼方のアストラ』はおもしろい？つまらない？【評価レビュー・感想】",
-    "author": "超辛口なアニメ感想・評価レビュー",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "sQhNnXjdqBA",
-    "duration": "3:01",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（超辛口なアニメ感想・評価レビュー）。",
-    "tags": [
-      "自動取得",
-      "彼方のアストラ"
-    ],
-    "auto": true,
-    "anime": "彼方のアストラ",
-    "reading": "かなたのあすとら"
   }
 ];
 
