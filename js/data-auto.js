@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto__hhPmeATbJM",
+    "title": "【MAD】『けいおん!』（K-ON!）　学園祭ライブ‼「U & I」",
+    "author": "けいおん部",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "_hhPmeATbJM",
+    "duration": "4:36",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（けいおん部）。",
+    "tags": [
+      "自動取得",
+      "けいおん!"
+    ],
+    "auto": true,
+    "anime": "けいおん!",
+    "reading": "けいおん!"
+  },
+  {
     "id": "auto_zphlj3rzJoM",
     "title": "アニメ『デート・ア・ライブF Last Date』ティザーPV",
     "author": "KADOKAWAanime",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "あの日見た花の名前を僕達はまだ知らない。",
     "reading": "あのひみたはなのなまえをぼくたちはまだしらない。"
-  },
-  {
-    "id": "auto__OOwCTzoq3E",
-    "title": "【祝三期MAD】僕のヒーローアカデミア×-CQCQ- 『雄英体育祭編』#MAD #ヒロアカ",
-    "author": "k k",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "_OOwCTzoq3E",
-    "duration": "3:43",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（k k）。",
-    "tags": [
-      "自動取得",
-      "僕のヒーローアカデミア"
-    ],
-    "auto": true,
-    "anime": "僕のヒーローアカデミア",
-    "reading": "ぼくのひーろーあかでみあ"
   }
 ];
 
