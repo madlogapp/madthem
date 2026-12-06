@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_PthUyvzUhqk",
+    "title": "【MAD/AMV】スカー/SCAR【BLEACH 千年血戦篇】",
+    "author": "",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "PthUyvzUhqk",
+    "duration": "4:20",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（）。",
+    "tags": [
+      "自動取得",
+      "BLEACH 千年血戦篇"
+    ],
+    "auto": true,
+    "anime": "BLEACH 千年血戦篇",
+    "reading": "BLEACH せんねんけっせんへん"
+  },
+  {
     "id": "auto__hhPmeATbJM",
     "title": "【MAD】『けいおん!』（K-ON!）　学園祭ライブ‼「U & I」",
     "author": "けいおん部",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "BLEACH",
     "reading": "BLEACH"
-  },
-  {
-    "id": "auto_0gh6mNjiYQk",
-    "title": "MAD あの花 ×『一番の宝物』",
-    "author": "熱血MADバーストストリーマー",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "0gh6mNjiYQk",
-    "duration": "5:58",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（熱血MADバーストストリーマー）。",
-    "tags": [
-      "自動取得",
-      "あの日見た花の名前を僕達はまだ知らない。"
-    ],
-    "auto": true,
-    "anime": "あの日見た花の名前を僕達はまだ知らない。",
-    "reading": "あのひみたはなのなまえをぼくたちはまだしらない。"
   }
 ];
 
