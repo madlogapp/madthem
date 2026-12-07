@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_zDsOLBd_Cyg",
+    "title": "【MAD】ブルーロック/モンストロ",
+    "author": "ねむねこ【MAD】",
+    "type": "single",
+    "genres": [
+      "ロック"
+    ],
+    "youtubeId": "zDsOLBd_Cyg",
+    "duration": "3:16",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（ねむねこ【MAD】）。",
+    "tags": [
+      "自動取得",
+      "ブルーロック"
+    ],
+    "auto": true,
+    "anime": "ブルーロック",
+    "reading": "ぶるーろっく"
+  },
+  {
     "id": "auto_11WDoDpHcsg",
     "title": "【MAD】ハイキュー/繋げ",
     "author": "りさ",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "葬送のフリーレン",
     "reading": "そうそうのふりーれん"
-  },
-  {
-    "id": "auto_7QZ9vU7D0HU",
-    "title": "【MAD】暗殺教室×今はいいんだよ#暗殺教室#今はいいんだよ#mad",
-    "author": "ただのアニメ好きチャンネル",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "7QZ9vU7D0HU",
-    "duration": "2:26",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（ただのアニメ好きチャンネル）。",
-    "tags": [
-      "自動取得",
-      "暗殺教室"
-    ],
-    "auto": true,
-    "anime": "暗殺教室",
-    "reading": "あんさつきょうしつ"
   }
 ];
 
