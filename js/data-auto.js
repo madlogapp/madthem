@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_11WDoDpHcsg",
+    "title": "【MAD】ハイキュー/繋げ",
+    "author": "りさ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "11WDoDpHcsg",
+    "duration": "5:03",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（りさ）。",
+    "tags": [
+      "自動取得",
+      "ハイキュー!!"
+    ],
+    "auto": true,
+    "anime": "ハイキュー!!",
+    "reading": "はいきゅー!!"
+  },
+  {
     "id": "auto_PthUyvzUhqk",
     "title": "【MAD/AMV】スカー/SCAR【BLEACH 千年血戦篇】",
     "author": "",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "暗殺教室",
     "reading": "あんさつきょうしつ"
-  },
-  {
-    "id": "auto_XbhBT0u0Cmo",
-    "title": "【期間限定】TVアニメ『BLEACH』ED映像｜「HANABI」いきものがかり",
-    "author": "『BLEACH』アニメ公式チャンネル",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "XbhBT0u0Cmo",
-    "duration": "1:36",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（『BLEACH』アニメ公式チャンネル）。",
-    "tags": [
-      "自動取得",
-      "BLEACH"
-    ],
-    "auto": true,
-    "anime": "BLEACH",
-    "reading": "BLEACH"
   }
 ];
 
