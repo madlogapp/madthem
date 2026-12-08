@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_39WOhmzcNak",
+    "title": "新世紀エヴァンゲリオンMAD【白日】(明滅注意)",
+    "author": "ฅ^•ω•^ฅ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "39WOhmzcNak",
+    "duration": "5:12",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（ฅ^•ω•^ฅ）。",
+    "tags": [
+      "自動取得",
+      "新世紀エヴァンゲリオン"
+    ],
+    "auto": true,
+    "anime": "新世紀エヴァンゲリオン",
+    "reading": "しんせいきえゔぁんげりおん"
+  },
+  {
     "id": "auto_OOqDOj3CGgo",
     "title": "人気漫画を実写化！『ホリミヤ』予告編",
     "author": "シネマトゥデイ",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "怪獣８号",
     "reading": "かいじゅう８ごう"
-  },
-  {
-    "id": "auto_iBW64o1rbvM",
-    "title": "【MAD】聲の形×Walking with you",
-    "author": "狸タヌキ",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "iBW64o1rbvM",
-    "duration": "3:44",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（狸タヌキ）。",
-    "tags": [
-      "自動取得",
-      "聲の形"
-    ],
-    "auto": true,
-    "anime": "聲の形",
-    "reading": "こえのかたち"
   }
 ];
 
