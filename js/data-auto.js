@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_OOqDOj3CGgo",
+    "title": "人気漫画を実写化！『ホリミヤ』予告編",
+    "author": "シネマトゥデイ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "OOqDOj3CGgo",
+    "duration": "1:04",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（シネマトゥデイ）。",
+    "tags": [
+      "自動取得",
+      "ホリミヤ"
+    ],
+    "auto": true,
+    "anime": "ホリミヤ",
+    "reading": "ほりみや"
+  },
+  {
     "id": "auto_zDsOLBd_Cyg",
     "title": "【MAD】ブルーロック/モンストロ",
     "author": "ねむねこ【MAD】",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "聲の形",
     "reading": "こえのかたち"
-  },
-  {
-    "id": "auto_GNSjgGCz0H0",
-    "title": "『葬送のフリーレン』 ヨルシカ-アルジャーノン 【MAD/AMV】",
-    "author": "たっぴー",
-    "type": "single",
-    "genres": [
-      "ロック"
-    ],
-    "youtubeId": "GNSjgGCz0H0",
-    "duration": "4:04",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（たっぴー）。",
-    "tags": [
-      "自動取得",
-      "葬送のフリーレン"
-    ],
-    "auto": true,
-    "anime": "葬送のフリーレン",
-    "reading": "そうそうのふりーれん"
   }
 ];
 
