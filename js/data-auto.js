@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_HTV6oZgDCMU",
+    "title": "推しの子×ぼくのかみさま【MAD】",
+    "author": "ベジット【MAD】",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "HTV6oZgDCMU",
+    "duration": "2:44",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（ベジット【MAD】）。",
+    "tags": [
+      "自動取得",
+      "【推しの子】"
+    ],
+    "auto": true,
+    "anime": "【推しの子】",
+    "reading": "【おしのこ】"
+  },
+  {
     "id": "auto_xwGAklNvcKE",
     "title": "【ヒロアカMAD】けっかおーらい",
     "author": "無個性のロキシー",
@@ -21981,29 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "道",
     "reading": "みち"
-  },
-  {
-    "id": "auto_tTVMA8hBSNc",
-    "title": "【MAD】ハルジオン✖︎恋愛要素アニメ　ラブコメ　感動　【YOASOBI】",
-    "author": "よペか",
-    "type": "single",
-    "genres": [
-      "J-POP",
-      "バラード"
-    ],
-    "youtubeId": "tTVMA8hBSNc",
-    "duration": "3:24",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（よペか）。",
-    "tags": [
-      "自動取得",
-      "Biri-Biri"
-    ],
-    "auto": true,
-    "anime": "Biri-Biri",
-    "reading": "Biri-Biri"
   }
 ];
 
