@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_b0ml1lqhpWw",
+    "title": "PSYCHO-PASS　〜正義〜",
+    "author": "おすけ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "b0ml1lqhpWw",
+    "duration": "10:42",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（おすけ）。",
+    "tags": [
+      "自動取得",
+      "PSYCHO-PASS サイコパス"
+    ],
+    "auto": true,
+    "anime": "PSYCHO-PASS サイコパス",
+    "reading": "PSYCHO-PASS さいこぱす"
+  },
+  {
     "id": "auto_HTV6oZgDCMU",
     "title": "推しの子×ぼくのかみさま【MAD】",
     "author": "ベジット【MAD】",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "BLEACH",
     "reading": "BLEACH"
-  },
-  {
-    "id": "auto_qabqhNQS-S0",
-    "title": "sumika / 運命【Music Video】",
-    "author": "sumika official",
-    "type": "single",
-    "genres": [
-      "ロック"
-    ],
-    "youtubeId": "qabqhNQS-S0",
-    "duration": "4:27",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（sumika official）。",
-    "tags": [
-      "自動取得",
-      "道"
-    ],
-    "auto": true,
-    "anime": "道",
-    "reading": "みち"
   }
 ];
 
