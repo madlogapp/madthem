@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_xwGAklNvcKE",
+    "title": "【ヒロアカMAD】けっかおーらい",
+    "author": "無個性のロキシー",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "xwGAklNvcKE",
+    "duration": "2:47",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（無個性のロキシー）。",
+    "tags": [
+      "自動取得",
+      "けっかおーらい"
+    ],
+    "auto": true,
+    "anime": "けっかおーらい",
+    "reading": "けっかおーらい"
+  },
+  {
     "id": "auto_CM4iVSsD524",
     "title": "ONE OK ROCK × Monster Hunter Now - \"Make It Out Alive\" Music Video",
     "author": "ONE OK ROCK",
@@ -21982,28 +22004,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "Biri-Biri",
     "reading": "Biri-Biri"
-  },
-  {
-    "id": "auto_pacYr98K1KM",
-    "title": "【MAD】七つの大罪 × 君の神様になりたい。",
-    "author": "MADまろん",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "pacYr98K1KM",
-    "duration": "4:10",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（MADまろん）。",
-    "tags": [
-      "自動取得",
-      "七つの大罪"
-    ],
-    "auto": true,
-    "anime": "七つの大罪",
-    "reading": "ななつのたいざい"
   }
 ];
 
