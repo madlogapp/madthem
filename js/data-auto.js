@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_9lnSFVFAWzU",
+    "title": "【MAD】 Re：make　【進撃の巨人】　Atack on titan （HD）",
+    "author": "Movies",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "9lnSFVFAWzU",
+    "duration": "3:21",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Movies）。",
+    "tags": [
+      "自動取得",
+      "進撃の巨人"
+    ],
+    "auto": true,
+    "anime": "進撃の巨人",
+    "reading": "しんげきのきょじん"
+  },
+  {
     "id": "auto_b0ml1lqhpWw",
     "title": "PSYCHO-PASS　〜正義〜",
     "author": "おすけ",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "オッドタクシー",
     "reading": "おっどたくしー"
-  },
-  {
-    "id": "auto_8VkqmqTAr3U",
-    "title": "【BLEACH】名言・名場面集 【名言】【MAD】",
-    "author": "yun yun",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "8VkqmqTAr3U",
-    "duration": "5:24",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（yun yun）。",
-    "tags": [
-      "自動取得",
-      "BLEACH"
-    ],
-    "auto": true,
-    "anime": "BLEACH",
-    "reading": "BLEACH"
   }
 ];
 
