@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_r_r3qI7khgE",
+    "title": "SAKAMOTO DAYS | BEST BOUT NO.1 SPECIAL VIDEO",
+    "author": "ジャンプチャンネル",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "r_r3qI7khgE",
+    "duration": "1:03",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（ジャンプチャンネル）。",
+    "tags": [
+      "自動取得",
+      "SAKAMOTO DAYS"
+    ],
+    "auto": true,
+    "anime": "SAKAMOTO DAYS",
+    "reading": "SAKAMOTO DAYS"
+  },
+  {
     "id": "auto_9lnSFVFAWzU",
     "title": "【MAD】 Re：make　【進撃の巨人】　Atack on titan （HD）",
     "author": "Movies",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "やはり俺の青春ラブコメはまちがっている。",
     "reading": "やはりおれのせいしゅんらぶこめはまちがっている。"
-  },
-  {
-    "id": "auto_84wS5i7txXo",
-    "title": "ODDTAXI // オッドタクシー OP - ODDTAXI - Drum Cover",
-    "author": "AniDrums",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "84wS5i7txXo",
-    "duration": "1:30",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（AniDrums）。",
-    "tags": [
-      "自動取得",
-      "オッドタクシー"
-    ],
-    "auto": true,
-    "anime": "オッドタクシー",
-    "reading": "おっどたくしー"
   }
 ];
 
