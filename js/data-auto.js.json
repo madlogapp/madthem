@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_z02-Qa6_9FI",
+    "title": "【MAD】鬼滅の刃刀鍛冶の里編×絆の奇跡　【セリフあり】",
+    "author": "",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "z02-Qa6_9FI",
+    "duration": "3:39",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（）。",
+    "tags": [
+      "自動取得",
+      "鬼滅の刃 刀鍛冶の里編"
+    ],
+    "auto": true,
+    "anime": "鬼滅の刃 刀鍛冶の里編",
+    "reading": "おにほろのは かたなかじのさとへん"
+  },
+  {
     "id": "auto_r_r3qI7khgE",
     "title": "SAKAMOTO DAYS | BEST BOUT NO.1 SPECIAL VIDEO",
     "author": "ジャンプチャンネル",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "進撃の巨人",
     "reading": "しんげきのきょじん"
-  },
-  {
-    "id": "auto_Ckjwg3fWlGg",
-    "title": "【MAD】俺ガイル「アイネクライネ」",
-    "author": "マルボロック",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "Ckjwg3fWlGg",
-    "duration": "4:54",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（マルボロック）。",
-    "tags": [
-      "自動取得",
-      "やはり俺の青春ラブコメはまちがっている。"
-    ],
-    "auto": true,
-    "anime": "やはり俺の青春ラブコメはまちがっている。",
-    "reading": "やはりおれのせいしゅんらぶこめはまちがっている。"
   }
 ]
