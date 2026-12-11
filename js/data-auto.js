@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_YX2iRdKUsII",
+    "title": "【AMV】葬送的芙莉蓮『葬送のフリーレン』/ただ声一つ",
+    "author": "緣的輪迴",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "YX2iRdKUsII",
+    "duration": "2:48",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（緣的輪迴）。",
+    "tags": [
+      "自動取得",
+      "葬送のフリーレン"
+    ],
+    "auto": true,
+    "anime": "葬送のフリーレン",
+    "reading": "そうそうのふりーれん"
+  },
+  {
     "id": "auto_DkIbOnT4L2Q",
     "title": "『夜と青』×『Fate/stay night [UBW] MAD』 supercell 魔法使いの夜",
     "author": "映像制作部(旧わせがく高等学校東京キャンパス)",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "ONE PIECE",
     "reading": "ONE PIECE"
-  },
-  {
-    "id": "auto_U3vURUlw2mA",
-    "title": "【IRIS OUT】ポケモンレジェンズZA映画予告風MAD【映画チェンソーマンレゼ編】",
-    "author": "AXチャンネル",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "U3vURUlw2mA",
-    "duration": "1:32",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（AXチャンネル）。",
-    "tags": [
-      "自動取得",
-      "IRIS OUT"
-    ],
-    "auto": true,
-    "anime": "IRIS OUT",
-    "reading": "IRIS OUT"
   }
 ];
 
