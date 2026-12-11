@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_DkIbOnT4L2Q",
+    "title": "『夜と青』×『Fate/stay night [UBW] MAD』 supercell 魔法使いの夜",
+    "author": "映像制作部(旧わせがく高等学校東京キャンパス)",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "DkIbOnT4L2Q",
+    "duration": "3:48",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（映像制作部(旧わせがく高等学校東京キャンパス)）。",
+    "tags": [
+      "自動取得",
+      "Fate/stay night [Unlimited Blade Works]"
+    ],
+    "auto": true,
+    "anime": "Fate/stay night [Unlimited Blade Works]",
+    "reading": "Fate/stay night [Unlimited Blade Works]"
+  },
+  {
     "id": "auto_goQRaegPHE8",
     "title": "【MAD】ヒバナ×Dr.STONE",
     "author": "バニラモナカ",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "IRIS OUT",
     "reading": "IRIS OUT"
-  },
-  {
-    "id": "auto_vyVBaUf50so",
-    "title": "【MAD】【オリジナル曲】降り注ぐ歌詞に音をつけていく者[溢れていく愛]#薫る花は凛と咲く #manga #anime #マガジン #恋愛 #両片思い #青春 #学園 #音楽 #MAD",
-    "author": "降り注ぐ歌詞に音をつけていく者(Roast Beef)",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "vyVBaUf50so",
-    "duration": "3:49",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（降り注ぐ歌詞に音をつけていく者(Roast Beef)）。",
-    "tags": [
-      "自動取得",
-      "Queens"
-    ],
-    "auto": true,
-    "anime": "Queens",
-    "reading": "Queens"
   }
 ];
 
