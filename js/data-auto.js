@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_goQRaegPHE8",
+    "title": "【MAD】ヒバナ×Dr.STONE",
+    "author": "バニラモナカ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "goQRaegPHE8",
+    "duration": "3:37",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（バニラモナカ）。",
+    "tags": [
+      "自動取得",
+      "カガリ ヒバナ"
+    ],
+    "auto": true,
+    "anime": "カガリ ヒバナ",
+    "reading": "かがり ひばな"
+  },
+  {
     "id": "auto_z02-Qa6_9FI",
     "title": "【MAD】鬼滅の刃刀鍛冶の里編×絆の奇跡　【セリフあり】",
     "author": "",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "Queens",
     "reading": "Queens"
-  },
-  {
-    "id": "auto_Qh9NirPJOhk",
-    "title": "【MAD】誰ガ為ノ世界【進撃の巨人】",
-    "author": "長谷川一真",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "Qh9NirPJOhk",
-    "duration": "3:46",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（長谷川一真）。",
-    "tags": [
-      "自動取得",
-      "進撃の巨人"
-    ],
-    "auto": true,
-    "anime": "進撃の巨人",
-    "reading": "しんげきのきょじん"
   }
 ];
 
