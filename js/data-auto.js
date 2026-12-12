@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_QihwSDDdzuE",
+    "title": "名前のない怪物 (フルバージョン) - アニメ 『PSYCHO-PASS』エンディングソング - アニメ名場面付き",
+    "author": "アニメソングコレクション",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "QihwSDDdzuE",
+    "duration": "5:14",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（アニメソングコレクション）。",
+    "tags": [
+      "自動取得",
+      "PSYCHO-PASS サイコパス"
+    ],
+    "auto": true,
+    "anime": "PSYCHO-PASS サイコパス",
+    "reading": "PSYCHO-PASS さいこぱす"
+  },
+  {
     "id": "auto_JhNX6X8JhP4",
     "title": "【MAD/AMV】メイドインアビス 深き魂の黎明x ANIMA -ReoNa",
     "author": "デデデデッブ",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "ドラゴンボール",
     "reading": "どらごんぼーる"
-  },
-  {
-    "id": "auto_t40CR6hjnyc",
-    "title": "【MAD/AMV】薫る花は凛と咲く × キタニタツヤ『まなざしは光』",
-    "author": "パピデモ",
-    "type": "single",
-    "genres": [
-      "ロック"
-    ],
-    "youtubeId": "t40CR6hjnyc",
-    "duration": "1:56",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（パピデモ）。",
-    "tags": [
-      "自動取得",
-      "薫る花は凛と咲く"
-    ],
-    "auto": true,
-    "anime": "薫る花は凛と咲く",
-    "reading": "かおるはなはりんとさく"
   }
 ];
 
