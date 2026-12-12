@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_JhNX6X8JhP4",
+    "title": "【MAD/AMV】メイドインアビス 深き魂の黎明x ANIMA -ReoNa",
+    "author": "デデデデッブ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "JhNX6X8JhP4",
+    "duration": "4:28",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（デデデデッブ）。",
+    "tags": [
+      "自動取得",
+      "メイドインアビス 深き魂の黎明"
+    ],
+    "auto": true,
+    "anime": "メイドインアビス 深き魂の黎明",
+    "reading": "めいどいんあびす ふかきたましいのれいめい"
+  },
+  {
     "id": "auto_YX2iRdKUsII",
     "title": "【AMV】葬送的芙莉蓮『葬送のフリーレン』/ただ声一つ",
     "author": "緣的輪迴",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "薫る花は凛と咲く",
     "reading": "かおるはなはりんとさく"
-  },
-  {
-    "id": "auto_cbAQ_MpWM5o",
-    "title": "【MAD】ONE PIECE/エニエスロビー編×千本桜",
-    "author": "蒼月せんり",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "cbAQ_MpWM5o",
-    "duration": "3:27",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（蒼月せんり）。",
-    "tags": [
-      "自動取得",
-      "ONE PIECE"
-    ],
-    "auto": true,
-    "anime": "ONE PIECE",
-    "reading": "ONE PIECE"
   }
 ];
 
