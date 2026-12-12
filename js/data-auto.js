@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_Joo1IIesZbc",
+    "title": "MAD『やはり俺の青春ラブコメはまちがっている。続』【テロップあり】",
+    "author": "manual oregairu",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "Joo1IIesZbc",
+    "duration": "4:05",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（manual oregairu）。",
+    "tags": [
+      "自動取得",
+      "やはり俺の青春ラブコメはまちがっている。続"
+    ],
+    "auto": true,
+    "anime": "やはり俺の青春ラブコメはまちがっている。続",
+    "reading": "やはりおれのせいしゅんらぶこめはまちがっている。ぞく"
+  },
+  {
     "id": "auto_QihwSDDdzuE",
     "title": "名前のない怪物 (フルバージョン) - アニメ 『PSYCHO-PASS』エンディングソング - アニメ名場面付き",
     "author": "アニメソングコレクション",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "暗殺教室",
     "reading": "あんさつきょうしつ"
-  },
-  {
-    "id": "auto_AfgNQSbfOYo",
-    "title": "【MAD】ドラゴンボール【ヒバナ】",
-    "author": "DEHacks",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "AfgNQSbfOYo",
-    "duration": "3:24",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（DEHacks）。",
-    "tags": [
-      "自動取得",
-      "ドラゴンボール"
-    ],
-    "auto": true,
-    "anime": "ドラゴンボール",
-    "reading": "どらごんぼーる"
   }
 ];
 
