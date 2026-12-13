@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_v-npmtqgupU",
+    "title": "これまでの『ぼっち・ざ・ろっく』",
+    "author": "tefu",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "v-npmtqgupU",
+    "duration": "3:43",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（tefu）。",
+    "tags": [
+      "自動取得",
+      "ぼっち・ざ・ろっく！"
+    ],
+    "auto": true,
+    "anime": "ぼっち・ざ・ろっく！",
+    "reading": "ぼっち・ざ・ろっく！"
+  },
+  {
     "id": "auto_Joo1IIesZbc",
     "title": "MAD『やはり俺の青春ラブコメはまちがっている。続』【テロップあり】",
     "author": "manual oregairu",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "ハイキュー!!",
     "reading": "はいきゅー!!"
-  },
-  {
-    "id": "auto_mJKp9WdIvik",
-    "title": "『MAD』暗殺教室×キセキ『GReeeeN』栗ちゃんネルチャンネル登録者数100人記念！",
-    "author": "栗ちゃんネル",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "mJKp9WdIvik",
-    "duration": "4:31",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（栗ちゃんネル）。",
-    "tags": [
-      "自動取得",
-      "暗殺教室"
-    ],
-    "auto": true,
-    "anime": "暗殺教室",
-    "reading": "あんさつきょうしつ"
   }
 ];
 
