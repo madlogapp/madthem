@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_DIe6iIJQ5NM",
+    "title": "【ＭＡＤ】東京リベンジャーズ×沈丁花×【場地圭介】",
+    "author": "",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "DIe6iIJQ5NM",
+    "duration": "3:30",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（）。",
+    "tags": [
+      "自動取得",
+      "東京リベンジャーズ"
+    ],
+    "auto": true,
+    "anime": "東京リベンジャーズ",
+    "reading": "とうきょうりべんじゃーず"
+  },
+  {
     "id": "auto_v-npmtqgupU",
     "title": "これまでの『ぼっち・ざ・ろっく』",
     "author": "tefu",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "薬屋のひとりごと",
     "reading": "くすりやのひとりごと"
-  },
-  {
-    "id": "auto_P_CnT2GTHjU",
-    "title": "[MAD]ハイキュー!!×決戦スピリット 烏野高校",
-    "author": "玉堕たまだ",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "P_CnT2GTHjU",
-    "duration": "4:49",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（玉堕たまだ）。",
-    "tags": [
-      "自動取得",
-      "ハイキュー!!"
-    ],
-    "auto": true,
-    "anime": "ハイキュー!!",
-    "reading": "はいきゅー!!"
   }
 ];
 
