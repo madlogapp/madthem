@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_ZavjGCQ95xI",
+    "title": "Odd Taxi OP/Opening Full \"ODDTAXI\" by Skirt and PUNPEE -  オッドタクシーOP",
+    "author": "AniStar Music",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "ZavjGCQ95xI",
+    "duration": "3:24",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（AniStar Music）。",
+    "tags": [
+      "自動取得",
+      "オッドタクシー"
+    ],
+    "auto": true,
+    "anime": "オッドタクシー",
+    "reading": "おっどたくしー"
+  },
+  {
     "id": "auto_DIe6iIJQ5NM",
     "title": "【ＭＡＤ】東京リベンジャーズ×沈丁花×【場地圭介】",
     "author": "",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "オーバーロード",
     "reading": "おーばーろーど"
-  },
-  {
-    "id": "auto_P36pbCsivC4",
-    "title": "『薬屋のひとりごと』Web特別PV ‐猫猫＆壬氏編- 【毎週土曜24：55～ 日本テレビ系にて全国放送中！】",
-    "author": "TOHO animation チャンネル",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "P36pbCsivC4",
-    "duration": "1:24",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（TOHO animation チャンネル）。",
-    "tags": [
-      "自動取得",
-      "薬屋のひとりごと"
-    ],
-    "auto": true,
-    "anime": "薬屋のひとりごと",
-    "reading": "くすりやのひとりごと"
   }
 ];
 
