@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_zQEIxPqQDIU",
+    "title": "【MAD】機動戦士ガンダム 鉄血のオルフェンズ ウルズハント「SPECIALZ」",
+    "author": "コジコジ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "zQEIxPqQDIU",
+    "duration": "1:31",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（コジコジ）。",
+    "tags": [
+      "自動取得",
+      "機動戦士ガンダム 鉄血のオルフェンズ ウルズハント"
+    ],
+    "auto": true,
+    "anime": "機動戦士ガンダム 鉄血のオルフェンズ ウルズハント",
+    "reading": "きどうせんしがんだむ てっけつのおるふぇんず うるずはんと"
+  },
+  {
     "id": "auto_0zsrEDDcrnE",
     "title": "一人の少年のひと夏の戦争の物語り【MAD】【サマーウォーズ】　夢のまた夢",
     "author": "ゆーまる",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "贖罪",
     "reading": "しょくざい"
-  },
-  {
-    "id": "auto_KWXeaLtn6j8",
-    "title": "アニメ『弱虫ペダル（1期）』第2クールノンクレジットOP／♪：「弱虫な炎」DIRTY OLD MEN",
-    "author": "TOHO animation チャンネル",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "KWXeaLtn6j8",
-    "duration": "1:31",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（TOHO animation チャンネル）。",
-    "tags": [
-      "自動取得",
-      "天地無用! 魎皇鬼 第1期"
-    ],
-    "auto": true,
-    "anime": "天地無用! 魎皇鬼 第1期",
-    "reading": "てんちむよう! りょうおうき だい1き"
   }
 ]
