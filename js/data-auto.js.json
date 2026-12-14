@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_0zsrEDDcrnE",
+    "title": "一人の少年のひと夏の戦争の物語り【MAD】【サマーウォーズ】　夢のまた夢",
+    "author": "ゆーまる",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "0zsrEDDcrnE",
+    "duration": "4:24",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（ゆーまる）。",
+    "tags": [
+      "自動取得",
+      "サマーウォーズ"
+    ],
+    "auto": true,
+    "anime": "サマーウォーズ",
+    "reading": "さまーうぉーず"
+  },
+  {
     "id": "auto_GuKqzRahrEU",
     "title": "【炎炎ノ消防隊】インフェルノ-Mrs.GREEN APPLE【MAD】",
     "author": "Sera",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "天地無用! 魎皇鬼 第1期",
     "reading": "てんちむよう! りょうおうき だい1き"
-  },
-  {
-    "id": "auto_PDnrmVDJELQ",
-    "title": "SPY x FAMILY【MAD/AMV】Full Opening 2「SOUVENIR」",
-    "author": "Miao-chan AMV",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "PDnrmVDJELQ",
-    "duration": "4:21",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Miao-chan AMV）。",
-    "tags": [
-      "自動取得",
-      "スパイ教室"
-    ],
-    "auto": true,
-    "anime": "スパイ教室",
-    "reading": "すぱいきょうしつ"
   }
 ]
