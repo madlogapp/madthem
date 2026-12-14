@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_GuKqzRahrEU",
+    "title": "【炎炎ノ消防隊】インフェルノ-Mrs.GREEN APPLE【MAD】",
+    "author": "Sera",
+    "type": "single",
+    "genres": [
+      "J-POP"
+    ],
+    "youtubeId": "GuKqzRahrEU",
+    "duration": "3:35",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Sera）。",
+    "tags": [
+      "自動取得",
+      "炎炎ノ消防隊"
+    ],
+    "auto": true,
+    "anime": "炎炎ノ消防隊",
+    "reading": "ほのおほのおのしょうぼうたい"
+  },
+  {
     "id": "auto_ZavjGCQ95xI",
     "title": "Odd Taxi OP/Opening Full \"ODDTAXI\" by Skirt and PUNPEE -  オッドタクシーOP",
     "author": "AniStar Music",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "スパイ教室",
     "reading": "すぱいきょうしつ"
-  },
-  {
-    "id": "auto_OzXs5Rk2nFI",
-    "title": "【MAD】オーバーロード×Los!Los!Los!　リメイク&フルver",
-    "author": "プレイヤー",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "OzXs5Rk2nFI",
-    "duration": "3:37",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（プレイヤー）。",
-    "tags": [
-      "自動取得",
-      "オーバーロード"
-    ],
-    "auto": true,
-    "anime": "オーバーロード",
-    "reading": "おーばーろーど"
   }
 ];
 
