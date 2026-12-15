@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_70tfxcPRLxE",
+    "title": "【MAD】 千年続く幸福を 【平家物語】",
+    "author": "夕凪",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "70tfxcPRLxE",
+    "duration": "3:43",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（夕凪）。",
+    "tags": [
+      "自動取得",
+      "平家物語"
+    ],
+    "auto": true,
+    "anime": "平家物語",
+    "reading": "へいけものがたり"
+  },
+  {
     "id": "auto_zQEIxPqQDIU",
     "title": "【MAD】機動戦士ガンダム 鉄血のオルフェンズ ウルズハント「SPECIALZ」",
     "author": "コジコジ",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "暗殺教室",
     "reading": "あんさつきょうしつ"
-  },
-  {
-    "id": "auto_58zn-3PGX5c",
-    "title": "エヴァンゲリオンMAD【贖罪】",
-    "author": "ฅ^•ω•^ฅ",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "58zn-3PGX5c",
-    "duration": "4:32",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（ฅ^•ω•^ฅ）。",
-    "tags": [
-      "自動取得",
-      "贖罪"
-    ],
-    "auto": true,
-    "anime": "贖罪",
-    "reading": "しょくざい"
   }
 ]
