@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_c-hV0Dns0cU",
+    "title": "「MAD/AMV」呪術廻戦/アヴァン/Avant/Eve「Jujutsu Kaisen」「歌詞付き」",
+    "author": "Reki",
+    "type": "single",
+    "genres": [
+      "ボカロ"
+    ],
+    "youtubeId": "c-hV0Dns0cU",
+    "duration": "3:29",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Reki）。",
+    "tags": [
+      "自動取得",
+      "呪術廻戦"
+    ],
+    "auto": true,
+    "anime": "呪術廻戦",
+    "reading": "じゅじゅつかいせん"
+  },
+  {
     "id": "auto_70tfxcPRLxE",
     "title": "【MAD】 千年続く幸福を 【平家物語】",
     "author": "夕凪",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "BLEACH 千年血戦篇",
     "reading": "BLEACH せんねんけっせんへん"
-  },
-  {
-    "id": "auto_RG3nf13Nqww",
-    "title": "暗殺教室×英雄   【mad】",
-    "author": "yu ma",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "RG3nf13Nqww",
-    "duration": "3:18",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（yu ma）。",
-    "tags": [
-      "自動取得",
-      "暗殺教室"
-    ],
-    "auto": true,
-    "anime": "暗殺教室",
-    "reading": "あんさつきょうしつ"
   }
 ];
 
