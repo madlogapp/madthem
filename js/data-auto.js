@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_LYqt3PqR0KU",
+    "title": "デート・ア・ライブ×だれかの心臓になれたなら MAD",
+    "author": "あ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "LYqt3PqR0KU",
+    "duration": "3:47",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（あ）。",
+    "tags": [
+      "自動取得",
+      "デート・ア・ライブ"
+    ],
+    "auto": true,
+    "anime": "デート・ア・ライブ",
+    "reading": "でーと・あ・らいぶ"
+  },
+  {
     "id": "auto_1mgucGMhdEo",
     "title": "【MAD】ヴァンパイア【たまごっち！】",
     "author": "あずき(MAD)",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "葬送のフリーレン",
     "reading": "そうそうのふりーれん"
-  },
-  {
-    "id": "auto_RNGBKl5U27E",
-    "title": "[YURI ON ICE!!!] TOXIC",
-    "author": "Astral Kamara",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "RNGBKl5U27E",
-    "duration": "1:44",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Astral Kamara）。",
-    "tags": [
-      "自動取得",
-      "ユーリ!!! on ICE"
-    ],
-    "auto": true,
-    "anime": "ユーリ!!! on ICE",
-    "reading": "ゆーり!!! on ICE"
   }
 ];
 
