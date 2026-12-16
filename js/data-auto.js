@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_SoebFhM1pgM",
+    "title": "【MAD】機動戦士ガンダムAGE MEMORY OF EDEN【GUNDAM/AMV】",
+    "author": "clore1411",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "SoebFhM1pgM",
+    "duration": "8:07",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（clore1411）。",
+    "tags": [
+      "自動取得",
+      "機動戦士ガンダムAGE MEMORY OF EDEN"
+    ],
+    "auto": true,
+    "anime": "機動戦士ガンダムAGE MEMORY OF EDEN",
+    "reading": "きどうせんしがんだむAGE MEMORY OF EDEN"
+  },
+  {
     "id": "auto_c-hV0Dns0cU",
     "title": "「MAD/AMV」呪術廻戦/アヴァン/Avant/Eve「Jujutsu Kaisen」「歌詞付き」",
     "author": "Reki",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "マギアレコード 魔法少女まどか☆マギカ外伝",
     "reading": "まぎあれこーど まほうしょうじょまどか☆まぎかがいでん"
-  },
-  {
-    "id": "auto_5kVhoIiUw0I",
-    "title": "[MAD] Sennarin - Reaper 블리치 천년혈전(BLEACH 千年血戦篇) 매드무비 [일본어가사/발음/한국어해석]",
-    "author": "카스린",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "5kVhoIiUw0I",
-    "duration": "3:09",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（카스린）。",
-    "tags": [
-      "自動取得",
-      "BLEACH 千年血戦篇"
-    ],
-    "auto": true,
-    "anime": "BLEACH 千年血戦篇",
-    "reading": "BLEACH せんねんけっせんへん"
   }
 ];
 
