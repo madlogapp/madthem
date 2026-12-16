@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_1mgucGMhdEo",
+    "title": "【MAD】ヴァンパイア【たまごっち！】",
+    "author": "あずき(MAD)",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "1mgucGMhdEo",
+    "duration": "3:01",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（あずき(MAD)）。",
+    "tags": [
+      "自動取得",
+      "たまごっち!"
+    ],
+    "auto": true,
+    "anime": "たまごっち!",
+    "reading": "たまごっち!"
+  },
+  {
     "id": "auto_SoebFhM1pgM",
     "title": "【MAD】機動戦士ガンダムAGE MEMORY OF EDEN【GUNDAM/AMV】",
     "author": "clore1411",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "ユーリ!!! on ICE",
     "reading": "ゆーり!!! on ICE"
-  },
-  {
-    "id": "auto_RMUmMt7UoD8",
-    "title": "【魔法少女まどかマギカ】 MAD Magia",
-    "author": "鬼灯【不定期投稿】",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "RMUmMt7UoD8",
-    "duration": "5:10",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（鬼灯【不定期投稿】）。",
-    "tags": [
-      "自動取得",
-      "マギアレコード 魔法少女まどか☆マギカ外伝"
-    ],
-    "auto": true,
-    "anime": "マギアレコード 魔法少女まどか☆マギカ外伝",
-    "reading": "まぎあれこーど まほうしょうじょまどか☆まぎかがいでん"
   }
 ];
 
