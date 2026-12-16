@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_VOVstwuat0w",
+    "title": "【MAD】聲の形『欲望に満ちた青年団』",
+    "author": "「昴」",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "VOVstwuat0w",
+    "duration": "3:21",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（「昴」）。",
+    "tags": [
+      "自動取得",
+      "聲の形"
+    ],
+    "auto": true,
+    "anime": "聲の形",
+    "reading": "こえのかたち"
+  },
+  {
     "id": "auto_LYqt3PqR0KU",
     "title": "デート・ア・ライブ×だれかの心臓になれたなら MAD",
     "author": "あ",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "PSYCHO-PASS サイコパス",
     "reading": "PSYCHO-PASS さいこぱす"
-  },
-  {
-    "id": "auto_u9Eb2_iijAY",
-    "title": "【MAD/AMV】葬送のフリーレン×花嵐/Eve/",
-    "author": "hituma武士",
-    "type": "single",
-    "genres": [
-      "ボカロ"
-    ],
-    "youtubeId": "u9Eb2_iijAY",
-    "duration": "3:56",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（hituma武士）。",
-    "tags": [
-      "自動取得",
-      "葬送のフリーレン"
-    ],
-    "auto": true,
-    "anime": "葬送のフリーレン",
-    "reading": "そうそうのふりーれん"
   }
 ]
