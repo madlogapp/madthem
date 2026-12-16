@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_aMQTFbNQfto",
+    "title": "【MAD】天気の子×春を告げる#天気の子 #mad #春を告げる #youtubeはじめました",
+    "author": "AKATSUKI",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "aMQTFbNQfto",
+    "duration": "1:01",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（AKATSUKI）。",
+    "tags": [
+      "自動取得",
+      "天気の子"
+    ],
+    "auto": true,
+    "anime": "天気の子",
+    "reading": "てんきのこ"
+  },
+  {
     "id": "auto_VOVstwuat0w",
     "title": "【MAD】聲の形『欲望に満ちた青年団』",
     "author": "「昴」",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "魔法少女まどか☆マギカ",
     "reading": "まほうしょうじょまどか☆まぎか"
-  },
-  {
-    "id": "auto_iMfRqQxYeQk",
-    "title": "『MAD』PSYCHO-PASS  サイコパス/The Beginning",
-    "author": "kazuki",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "iMfRqQxYeQk",
-    "duration": "4:52",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（kazuki）。",
-    "tags": [
-      "自動取得",
-      "PSYCHO-PASS サイコパス"
-    ],
-    "auto": true,
-    "anime": "PSYCHO-PASS サイコパス",
-    "reading": "PSYCHO-PASS さいこぱす"
   }
 ];
 
