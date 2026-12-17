@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_k7qsDHhZuaY",
+    "title": "【MAD】鬼滅の刃×天ノ弱　善逸ver.",
+    "author": "ぽっぽ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "k7qsDHhZuaY",
+    "duration": "4:26",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（ぽっぽ）。",
+    "tags": [
+      "自動取得",
+      "鬼滅の刃"
+    ],
+    "auto": true,
+    "anime": "鬼滅の刃",
+    "reading": "おにほろのは"
+  },
+  {
     "id": "auto_J-yRoXnT-k4",
     "title": "[Gurren Lagann] Internet Reactions to \"King Kittan's Heartwarming Tengen Breakthrough Scene\" | Ki...",
     "author": "ロボットアニメ反応集",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "薫る花は凛と咲く",
     "reading": "かおるはなはりんとさく"
-  },
-  {
-    "id": "auto_F4cX600O6QE",
-    "title": "【コナンMAD】IRIS OUT【劇場版「チェンソーマン　レゼ編」主題歌】",
-    "author": "No.1412",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "F4cX600O6QE",
-    "duration": "2:28",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（No.1412）。",
-    "tags": [
-      "自動取得",
-      "IRIS OUT"
-    ],
-    "auto": true,
-    "anime": "IRIS OUT",
-    "reading": "IRIS OUT"
   }
 ]
