@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_dYdrpVR-baY",
+    "title": "MaoMao Dance : when wishes bloom-想い咲く時 - Omoi saku toki (  the apothecary diaries)  full.",
+    "author": "Sâu Cos&Dance",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "dYdrpVR-baY",
+    "duration": "1:37",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Sâu Cos&Dance）。",
+    "tags": [
+      "自動取得",
+      "薬屋のひとりごと"
+    ],
+    "auto": true,
+    "anime": "薬屋のひとりごと",
+    "reading": "くすりやのひとりごと"
+  },
+  {
     "id": "auto_k7qsDHhZuaY",
     "title": "【MAD】鬼滅の刃×天ノ弱　善逸ver.",
     "author": "ぽっぽ",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "鬼滅の刃",
     "reading": "おにほろのは"
-  },
-  {
-    "id": "auto_ita72UOkS6k",
-    "title": "薫る花は凛と咲く × Seesaw【静止画MAD】",
-    "author": "ボイのりこ",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "ita72UOkS6k",
-    "duration": "2:15",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（ボイのりこ）。",
-    "tags": [
-      "自動取得",
-      "薫る花は凛と咲く"
-    ],
-    "auto": true,
-    "anime": "薫る花は凛と咲く",
-    "reading": "かおるはなはりんとさく"
   }
 ]
