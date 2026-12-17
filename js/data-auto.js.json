@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_J-yRoXnT-k4",
+    "title": "[Gurren Lagann] Internet Reactions to \"King Kittan's Heartwarming Tengen Breakthrough Scene\" | Ki...",
+    "author": "ロボットアニメ反応集",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "J-yRoXnT-k4",
+    "duration": "10:10",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（ロボットアニメ反応集）。",
+    "tags": [
+      "自動取得",
+      "天元突破グレンラガン"
+    ],
+    "auto": true,
+    "anime": "天元突破グレンラガン",
+    "reading": "てんげんとっぱぐれんらがん"
+  },
+  {
     "id": "auto_aMQTFbNQfto",
     "title": "【MAD】天気の子×春を告げる#天気の子 #mad #春を告げる #youtubeはじめました",
     "author": "AKATSUKI",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "IRIS OUT",
     "reading": "IRIS OUT"
-  },
-  {
-    "id": "auto_mTCpxsZIxSk",
-    "title": "魔法少女まどか☆マギカ MAD (ポケモン風)【中文字幕】",
-    "author": "青空ST",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "mTCpxsZIxSk",
-    "duration": "3:23",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（青空ST）。",
-    "tags": [
-      "自動取得",
-      "魔法少女まどか☆マギカ"
-    ],
-    "auto": true,
-    "anime": "魔法少女まどか☆マギカ",
-    "reading": "まほうしょうじょまどか☆まぎか"
   }
 ]
