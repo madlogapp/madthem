@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_Ul0lmIvIZ4E",
+    "title": "【MAD】「Evangelion 3.0+1.0」×「Joy to the World」【シン・エヴァンゲリオン劇場版:||】",
+    "author": "Null",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "Ul0lmIvIZ4E",
+    "duration": "2:42",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Null）。",
+    "tags": [
+      "自動取得",
+      "シン・エヴァンゲリオン劇場版:||"
+    ],
+    "auto": true,
+    "anime": "シン・エヴァンゲリオン劇場版:||",
+    "reading": "しん・えゔぁんげりおんげきじょうばん:||"
+  },
+  {
     "id": "auto_249edCt9I0c",
     "title": "【ブルーロック】さっさかサレンダー【手描き】",
     "author": "タオ",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "葬送のフリーレン",
     "reading": "そうそうのふりーれん"
-  },
-  {
-    "id": "auto_dnfon-lrD10",
-    "title": "【テニスの王子様】立海と四天でBad apple!!【手書き】",
-    "author": "Kurenoir",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "dnfon-lrD10",
-    "duration": "3:38",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Kurenoir）。",
-    "tags": [
-      "自動取得",
-      "テニスの王子様"
-    ],
-    "auto": true,
-    "anime": "テニスの王子様",
-    "reading": "てにすのおうじさま"
   }
 ]
