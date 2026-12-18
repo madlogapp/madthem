@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_ulkQhht1MAA",
+    "title": "【MAD/AMV】呪術廻戦×狂乱 Hey Kids!!",
+    "author": "水",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "ulkQhht1MAA",
+    "duration": "4:11",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（水）。",
+    "tags": [
+      "自動取得",
+      "呪術廻戦"
+    ],
+    "auto": true,
+    "anime": "呪術廻戦",
+    "reading": "じゅじゅつかいせん"
+  },
+  {
     "id": "auto_Ul0lmIvIZ4E",
     "title": "【MAD】「Evangelion 3.0+1.0」×「Joy to the World」【シン・エヴァンゲリオン劇場版:||】",
     "author": "Null",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "七つの大罪",
     "reading": "ななつのたいざい"
-  },
-  {
-    "id": "auto_Ix61KROdzDA",
-    "title": "[AMV] 葬送のフリーレン × ヨルシカ - 晴る -",
-    "author": "MistOfSea",
-    "type": "single",
-    "genres": [
-      "ロック"
-    ],
-    "youtubeId": "Ix61KROdzDA",
-    "duration": "4:51",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（MistOfSea）。",
-    "tags": [
-      "自動取得",
-      "葬送のフリーレン"
-    ],
-    "auto": true,
-    "anime": "葬送のフリーレン",
-    "reading": "そうそうのふりーれん"
   }
 ];
 
