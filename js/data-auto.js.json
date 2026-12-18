@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_249edCt9I0c",
+    "title": "【ブルーロック】さっさかサレンダー【手描き】",
+    "author": "タオ",
+    "type": "single",
+    "genres": [
+      "ロック"
+    ],
+    "youtubeId": "249edCt9I0c",
+    "duration": "3:37",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（タオ）。",
+    "tags": [
+      "自動取得",
+      "ブルーロック"
+    ],
+    "auto": true,
+    "anime": "ブルーロック",
+    "reading": "ぶるーろっく"
+  },
+  {
     "id": "auto_dYdrpVR-baY",
     "title": "MaoMao Dance : when wishes bloom-想い咲く時 - Omoi saku toki (  the apothecary diaries)  full.",
     "author": "Sâu Cos&Dance",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "テニスの王子様",
     "reading": "てにすのおうじさま"
-  },
-  {
-    "id": "auto_XtcJLZbbq8s",
-    "title": "【鬼滅の刃】YOASOBI 群青×柱の意志を継ぐ者※本誌ネタバレ注意　【MAD/AMV】demon slayer:kimetsu no yaiba",
-    "author": "はりねずみ太郎",
-    "type": "single",
-    "genres": [
-      "J-POP"
-    ],
-    "youtubeId": "XtcJLZbbq8s",
-    "duration": "4:08",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（はりねずみ太郎）。",
-    "tags": [
-      "自動取得",
-      "鬼滅の刃"
-    ],
-    "auto": true,
-    "anime": "鬼滅の刃",
-    "reading": "おにほろのは"
   }
 ]
