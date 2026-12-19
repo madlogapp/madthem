@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_qqxMJDx5aDI",
+    "title": "【MAD】聲の形×アイネクライネ～耳が聞こえない少女と人と関わることが怖くなった少年の物語～",
+    "author": "yuuka-ゆうか-",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "qqxMJDx5aDI",
+    "duration": "4:54",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（yuuka-ゆうか-）。",
+    "tags": [
+      "自動取得",
+      "聲の形"
+    ],
+    "auto": true,
+    "anime": "聲の形",
+    "reading": "こえのかたち"
+  },
+  {
     "id": "auto_xL6MKooCDQA",
     "title": "【セリフMAD】”勝つのは俺だ”【黒子のバスケ】",
     "author": "seki951",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "天気の子",
     "reading": "てんきのこ"
-  },
-  {
-    "id": "auto_p56Kg7xkGyo",
-    "title": "【MAD/AMV】僕のヒーローアカデミア × ざらめ/六等星　- セリフ入り -",
-    "author": "うちゅー",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "p56Kg7xkGyo",
-    "duration": "4:07",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（うちゅー）。",
-    "tags": [
-      "自動取得",
-      "僕のヒーローアカデミア"
-    ],
-    "auto": true,
-    "anime": "僕のヒーローアカデミア",
-    "reading": "ぼくのひーろーあかでみあ"
   }
 ];
 
