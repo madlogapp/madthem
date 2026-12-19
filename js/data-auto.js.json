@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_oiM5SJuAkus",
+    "title": "【MAD】『アヴァターラ』 Dragon Ball",
+    "author": "うどらごん",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "oiM5SJuAkus",
+    "duration": "4:33",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（うどらごん）。",
+    "tags": [
+      "自動取得",
+      "ドラゴンボール"
+    ],
+    "auto": true,
+    "anime": "ドラゴンボール",
+    "reading": "どらごんぼーる"
+  },
+  {
     "id": "auto_ulkQhht1MAA",
     "title": "【MAD/AMV】呪術廻戦×狂乱 Hey Kids!!",
     "author": "水",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "呪術廻戦",
     "reading": "じゅじゅつかいせん"
-  },
-  {
-    "id": "auto_WasAWh-ZOeQ",
-    "title": "【MAD/AMV】七つの大罪×雫【戒めの復活】",
-    "author": "くる",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "WasAWh-ZOeQ",
-    "duration": "3:15",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（くる）。",
-    "tags": [
-      "自動取得",
-      "七つの大罪"
-    ],
-    "auto": true,
-    "anime": "七つの大罪",
-    "reading": "ななつのたいざい"
   }
 ]
