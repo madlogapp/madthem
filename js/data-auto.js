@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_MrxupjHHTq0",
+    "title": "【MAD】サイコパス ~名前のない怪物",
+    "author": "めんめんたんたん",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "MrxupjHHTq0",
+    "duration": "5:12",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（めんめんたんたん）。",
+    "tags": [
+      "自動取得",
+      "PSYCHO-PASS サイコパス"
+    ],
+    "auto": true,
+    "anime": "PSYCHO-PASS サイコパス",
+    "reading": "PSYCHO-PASS さいこぱす"
+  },
+  {
     "id": "auto_oiM5SJuAkus",
     "title": "【MAD】『アヴァターラ』 Dragon Ball",
     "author": "うどらごん",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "【推しの子】",
     "reading": "【おしのこ】"
-  },
-  {
-    "id": "auto_EDda_YvNgGU",
-    "title": "【呪術廻戦】懷玉・玉折「MAD/AMV」燈 Akari 崎山蒼志｜Jujutsu Kaisen Season 2 ED Full｜中日字幕｜ CC.Eng subs",
-    "author": "Anime瘋動漫",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "EDda_YvNgGU",
-    "duration": "4:18",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Anime瘋動漫）。",
-    "tags": [
-      "自動取得",
-      "呪術廻戦"
-    ],
-    "auto": true,
-    "anime": "呪術廻戦",
-    "reading": "じゅじゅつかいせん"
   }
 ];
 
