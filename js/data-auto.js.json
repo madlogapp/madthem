@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_xL6MKooCDQA",
+    "title": "【セリフMAD】”勝つのは俺だ”【黒子のバスケ】",
+    "author": "seki951",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "xL6MKooCDQA",
+    "duration": "1:25",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（seki951）。",
+    "tags": [
+      "自動取得",
+      "黒子のバスケ"
+    ],
+    "auto": true,
+    "anime": "黒子のバスケ",
+    "reading": "くろこのばすけ"
+  },
+  {
     "id": "auto_MrxupjHHTq0",
     "title": "【MAD】サイコパス ~名前のない怪物",
     "author": "めんめんたんたん",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "僕のヒーローアカデミア",
     "reading": "ぼくのひーろーあかでみあ"
-  },
-  {
-    "id": "auto_L6nhU8s10GU",
-    "title": "【MAD/AMV】ライブ音響【推しの子】２期キャラソン「POP IN 2」歌：B小町 ルビー（CV：伊駒ゆりえ）、 有馬かな（CV：潘めぐみ）、 MEMちょ（CV：大久保瑠美）4K高画質",
-    "author": "misasin",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "L6nhU8s10GU",
-    "duration": "4:28",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（misasin）。",
-    "tags": [
-      "自動取得",
-      "【推しの子】"
-    ],
-    "auto": true,
-    "anime": "【推しの子】",
-    "reading": "【おしのこ】"
   }
 ]
