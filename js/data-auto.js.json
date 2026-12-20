@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_uXgWiimXPB8",
+    "title": "【MAD】モフモフインアビス【メイドインアビス】",
+    "author": "なぜ🥐",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "uXgWiimXPB8",
+    "duration": "1:51",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（なぜ🥐）。",
+    "tags": [
+      "自動取得",
+      "メイドインアビス"
+    ],
+    "auto": true,
+    "anime": "メイドインアビス",
+    "reading": "めいどいんあびす"
+  },
+  {
     "id": "auto_qqxMJDx5aDI",
     "title": "【MAD】聲の形×アイネクライネ～耳が聞こえない少女と人と関わることが怖くなった少年の物語～",
     "author": "yuuka-ゆうか-",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "ハイキュー!!",
     "reading": "はいきゅー!!"
-  },
-  {
-    "id": "auto_yt-SHZsqMCc",
-    "title": "天気の子×アスノヨゾラ哨戒班【MAD】",
-    "author": "channelとある",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "yt-SHZsqMCc",
-    "duration": "1:16",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（channelとある）。",
-    "tags": [
-      "自動取得",
-      "天気の子"
-    ],
-    "auto": true,
-    "anime": "天気の子",
-    "reading": "てんきのこ"
   }
 ]
