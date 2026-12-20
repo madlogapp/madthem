@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_6bGwaEisMRw",
+    "title": "【MAD】～まだ、そばにいたい～【俺ガイル】",
+    "author": "aki sora",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "6bGwaEisMRw",
+    "duration": "4:35",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（aki sora）。",
+    "tags": [
+      "自動取得",
+      "やはり俺の青春ラブコメはまちがっている。"
+    ],
+    "auto": true,
+    "anime": "やはり俺の青春ラブコメはまちがっている。",
+    "reading": "やはりおれのせいしゅんらぶこめはまちがっている。"
+  },
+  {
     "id": "auto_uXgWiimXPB8",
     "title": "【MAD】モフモフインアビス【メイドインアビス】",
     "author": "なぜ🥐",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "BLEACH",
     "reading": "BLEACH"
-  },
-  {
-    "id": "auto_TD555-EsTQM",
-    "title": "【MAD】オレンジ／SPYAIR【ハイキュー!!】【セリフ入り】【歌詞付き】ゴミ捨て場の決戦",
-    "author": "たつや",
-    "type": "single",
-    "genres": [
-      "ロック"
-    ],
-    "youtubeId": "TD555-EsTQM",
-    "duration": "3:53",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（たつや）。",
-    "tags": [
-      "自動取得",
-      "ハイキュー!!"
-    ],
-    "auto": true,
-    "anime": "ハイキュー!!",
-    "reading": "はいきゅー!!"
   }
 ];
 
