@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_OIp4c99YhRQ",
+    "title": "【MAD】コードギアス「Thank you for your life～君に出会えて～」",
+    "author": "gamaniasaikou",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "OIp4c99YhRQ",
+    "duration": "4:58",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（gamaniasaikou）。",
+    "tags": [
+      "自動取得",
+      "コードギアス 奪還のロゼ"
+    ],
+    "auto": true,
+    "anime": "コードギアス 奪還のロゼ",
+    "reading": "こーどぎあす だっかんのろぜ"
+  },
+  {
     "id": "auto_6bGwaEisMRw",
     "title": "【MAD】～まだ、そばにいたい～【俺ガイル】",
     "author": "aki sora",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "シュタインズ・ゲート",
     "reading": "しゅたいんず・げーと"
-  },
-  {
-    "id": "auto_oyPIjxfJfzI",
-    "title": "BLEACH/初代護廷十三隊×coldrain「FromToday」[MAD/AMV]",
-    "author": "ひなRock",
-    "type": "single",
-    "genres": [
-      "ロック"
-    ],
-    "youtubeId": "oyPIjxfJfzI",
-    "duration": "1:49",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（ひなRock）。",
-    "tags": [
-      "自動取得",
-      "BLEACH"
-    ],
-    "auto": true,
-    "anime": "BLEACH",
-    "reading": "BLEACH"
   }
 ];
 
