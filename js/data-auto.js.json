@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_OI6cUZwbQpc",
+    "title": "森口博子「フリージア / with 塩谷哲」MV (機動戦士ガンダム 鉄血のオルフェンズ)",
+    "author": "森口博子 オフィシャル YouTube チャンネル",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "OI6cUZwbQpc",
+    "duration": "6:08",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（森口博子 オフィシャル YouTube チャンネル）。",
+    "tags": [
+      "自動取得",
+      "機動戦士ガンダム 鉄血のオルフェンズ"
+    ],
+    "auto": true,
+    "anime": "機動戦士ガンダム 鉄血のオルフェンズ",
+    "reading": "きどうせんしがんだむ てっけつのおるふぇんず"
+  },
+  {
     "id": "auto_OIp4c99YhRQ",
     "title": "【MAD】コードギアス「Thank you for your life～君に出会えて～」",
     "author": "gamaniasaikou",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "名探偵コナン　水平線上の陰謀",
     "reading": "めいたんていこなん　すいへいせんうえのいんぼう"
-  },
-  {
-    "id": "auto_o6szfA3-7ZA",
-    "title": "【MAD】　シュタタタ！！　【Steins;Gate】",
-    "author": "Finch0205",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "o6szfA3-7ZA",
-    "duration": "1:55",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Finch0205）。",
-    "tags": [
-      "自動取得",
-      "シュタインズ・ゲート"
-    ],
-    "auto": true,
-    "anime": "シュタインズ・ゲート",
-    "reading": "しゅたいんず・げーと"
   }
 ]
