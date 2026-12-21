@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_Ke7y3U4lIxk",
+    "title": "幼女戦記  MAD  ⑩",
+    "author": "情二チャンネル",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "Ke7y3U4lIxk",
+    "duration": "5:01",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（情二チャンネル）。",
+    "tags": [
+      "自動取得",
+      "幼女戦記"
+    ],
+    "auto": true,
+    "anime": "幼女戦記",
+    "reading": "ようじょせんき"
+  },
+  {
     "id": "auto_OI6cUZwbQpc",
     "title": "森口博子「フリージア / with 塩谷哲」MV (機動戦士ガンダム 鉄血のオルフェンズ)",
     "author": "森口博子 オフィシャル YouTube チャンネル",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "チェンソーマン",
     "reading": "ちぇんそーまん"
-  },
-  {
-    "id": "auto_DfkQj3dtuGw",
-    "title": "【MAD】水平線×聲の形",
-    "author": "Plays.うたは",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "DfkQj3dtuGw",
-    "duration": "4:39",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Plays.うたは）。",
-    "tags": [
-      "自動取得",
-      "名探偵コナン　水平線上の陰謀"
-    ],
-    "auto": true,
-    "anime": "名探偵コナン　水平線上の陰謀",
-    "reading": "めいたんていこなん　すいへいせんうえのいんぼう"
   }
 ]
