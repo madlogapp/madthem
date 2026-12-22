@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_Yjq_5tLZCMo",
+    "title": "【MAD】天気の子×DAYBREAKFRONTLINE （最前線を駆け抜けろ）台詞あり",
+    "author": "ひなmad",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "Yjq_5tLZCMo",
+    "duration": "3:35",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（ひなmad）。",
+    "tags": [
+      "自動取得",
+      "天気の子"
+    ],
+    "auto": true,
+    "anime": "天気の子",
+    "reading": "てんきのこ"
+  },
+  {
     "id": "auto_Xs0njsMoZUI",
     "title": "「 MAD七つの大罪」フィクサー",
     "author": "シャナ",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "ちはやふる",
     "reading": "ちはやふる"
-  },
-  {
-    "id": "auto__PRaywfa1LE",
-    "title": "『チェンソーマン 刺客篇』ティザーPV／Chainsaw Man –  Assassins Arc Official Teaser",
-    "author": "MAPPA CHANNEL",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "_PRaywfa1LE",
-    "duration": "1:00",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（MAPPA CHANNEL）。",
-    "tags": [
-      "自動取得",
-      "チェンソーマン 刺客篇"
-    ],
-    "auto": true,
-    "anime": "チェンソーマン 刺客篇",
-    "reading": "ちぇんそーまん しかくへん"
   }
 ];
 
