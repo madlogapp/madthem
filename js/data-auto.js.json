@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_JD2L96uAUgw",
+    "title": "【MAD】【言の葉の庭】夢灯籠",
+    "author": "ぴよみかん",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "JD2L96uAUgw",
+    "duration": "2:22",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（ぴよみかん）。",
+    "tags": [
+      "自動取得",
+      "言の葉の庭"
+    ],
+    "auto": true,
+    "anime": "言の葉の庭",
+    "reading": "ことのはのにわ"
+  },
+  {
     "id": "auto_Yjq_5tLZCMo",
     "title": "【MAD】天気の子×DAYBREAKFRONTLINE （最前線を駆け抜けろ）台詞あり",
     "author": "ひなmad",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "黒子のバスケ",
     "reading": "くろこのばすけ"
-  },
-  {
-    "id": "auto_njgEEdtf0Yg",
-    "title": "[MAD] CHIHAYAFURU x power of the dream",
-    "author": "Ed",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "njgEEdtf0Yg",
-    "duration": "1:30",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Ed）。",
-    "tags": [
-      "自動取得",
-      "ちはやふる"
-    ],
-    "auto": true,
-    "anime": "ちはやふる",
-    "reading": "ちはやふる"
   }
 ]
