@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_Xs0njsMoZUI",
+    "title": "「 MAD七つの大罪」フィクサー",
+    "author": "シャナ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "Xs0njsMoZUI",
+    "duration": "4:02",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（シャナ）。",
+    "tags": [
+      "自動取得",
+      "ミスターフィクサー"
+    ],
+    "auto": true,
+    "anime": "ミスターフィクサー",
+    "reading": "みすたーふぃくさー"
+  },
+  {
     "id": "auto_Ke7y3U4lIxk",
     "title": "幼女戦記  MAD  ⑩",
     "author": "情二チャンネル",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "チェンソーマン 刺客篇",
     "reading": "ちぇんそーまん しかくへん"
-  },
-  {
-    "id": "auto_2iqrDGcOFlY",
-    "title": "[Chainsaw Man] OVERDRIVE (Original Song) - Aki アニメシネマ | Kobeni AMV [4K]",
-    "author": "Aki アニメシネマ",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "2iqrDGcOFlY",
-    "duration": "3:35",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Aki アニメシネマ）。",
-    "tags": [
-      "自動取得",
-      "チェンソーマン"
-    ],
-    "auto": true,
-    "anime": "チェンソーマン",
-    "reading": "ちぇんそーまん"
   }
 ];
 
