@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_3JMFot_oXp8",
+    "title": "Psycho- Pass Amv.",
+    "author": "Daria Kotova",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "3JMFot_oXp8",
+    "duration": "1:04",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Daria Kotova）。",
+    "tags": [
+      "自動取得",
+      "PSYCHO-PASS サイコパス"
+    ],
+    "auto": true,
+    "anime": "PSYCHO-PASS サイコパス",
+    "reading": "PSYCHO-PASS さいこぱす"
+  },
+  {
     "id": "auto_ml-CylSRYcE",
     "title": "【MAD】Hello, Again～昔からある場所～【葬送のフリーレン】",
     "author": "てけとー",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "僕のヒーローアカデミア THE MOVIE ワールド ヒーローズ ミッション ≪旅立ち≫",
     "reading": "ぼくのひーろーあかでみあ THE MOVIE わーるど ひーろーず みっしょん ≪たびだち≫"
-  },
-  {
-    "id": "auto_iOtDzZhgha4",
-    "title": "【MAD】四月は君の嘘 / with you feat.Me",
-    "author": "Yuk1no",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "iOtDzZhgha4",
-    "duration": "3:49",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Yuk1no）。",
-    "tags": [
-      "自動取得",
-      "四月は君の嘘"
-    ],
-    "auto": true,
-    "anime": "四月は君の嘘",
-    "reading": "しがつはくんのうそ"
   }
 ]
