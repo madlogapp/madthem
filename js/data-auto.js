@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_ml-CylSRYcE",
+    "title": "【MAD】Hello, Again～昔からある場所～【葬送のフリーレン】",
+    "author": "てけとー",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "ml-CylSRYcE",
+    "duration": "1:31",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（てけとー）。",
+    "tags": [
+      "自動取得",
+      "葬送のフリーレン"
+    ],
+    "auto": true,
+    "anime": "葬送のフリーレン",
+    "reading": "そうそうのふりーれん"
+  },
+  {
     "id": "auto_kmkviXWUGgo",
     "title": "【MAD】ダンダダン（一期）×オトノケ",
     "author": "だんご大崩壊だんご",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "四月は君の嘘",
     "reading": "しがつはくんのうそ"
-  },
-  {
-    "id": "auto_r21F6u4d_PQ",
-    "title": "【MAD】-約束のネバーランド×夜に駆ける-",
-    "author": "ちょこ",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "r21F6u4d_PQ",
-    "duration": "1:57",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（ちょこ）。",
-    "tags": [
-      "自動取得",
-      "約束のネバーランド"
-    ],
-    "auto": true,
-    "anime": "約束のネバーランド",
-    "reading": "やくそくのねばーらんど"
   }
 ];
 
