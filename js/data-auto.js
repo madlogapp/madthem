@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_kmkviXWUGgo",
+    "title": "【MAD】ダンダダン（一期）×オトノケ",
+    "author": "だんご大崩壊だんご",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "kmkviXWUGgo",
+    "duration": "3:04",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（だんご大崩壊だんご）。",
+    "tags": [
+      "自動取得",
+      "ダンダダン"
+    ],
+    "auto": true,
+    "anime": "ダンダダン",
+    "reading": "だんだだん"
+  },
+  {
     "id": "auto_JD2L96uAUgw",
     "title": "【MAD】【言の葉の庭】夢灯籠",
     "author": "ぴよみかん",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "約束のネバーランド",
     "reading": "やくそくのねばーらんど"
-  },
-  {
-    "id": "auto_eYDjE6fFheY",
-    "title": "【MAD】黒子のバスケ ~誠凛高校 VS 桐皇学園高校~",
-    "author": "Grim_Heartfilmz",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "eYDjE6fFheY",
-    "duration": "3:34",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Grim_Heartfilmz）。",
-    "tags": [
-      "自動取得",
-      "黒子のバスケ"
-    ],
-    "auto": true,
-    "anime": "黒子のバスケ",
-    "reading": "くろこのばすけ"
   }
 ];
 
