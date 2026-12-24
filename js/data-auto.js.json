@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_LAwEXhJMgXA",
+    "title": "【MAD】Fate/stay night [Unlimited Blade Works] × IMAGINARY LIKE THE JUSTICE",
+    "author": "List",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "LAwEXhJMgXA",
+    "duration": "4:47",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（List）。",
+    "tags": [
+      "自動取得",
+      "運命"
+    ],
+    "auto": true,
+    "anime": "運命",
+    "reading": "うんめい"
+  },
+  {
     "id": "auto_3JMFot_oXp8",
     "title": "Psycho- Pass Amv.",
     "author": "Daria Kotova",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "四月は君の嘘",
     "reading": "しがつはくんのうそ"
-  },
-  {
-    "id": "auto_a8LNRSWC42k",
-    "title": "【ヒロアカMAD】ホークス × ワタリドリ【セリフ入り】",
-    "author": "そると-Salt-",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "a8LNRSWC42k",
-    "duration": "4:16",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（そると-Salt-）。",
-    "tags": [
-      "自動取得",
-      "僕のヒーローアカデミア THE MOVIE ワールド ヒーローズ ミッション ≪旅立ち≫"
-    ],
-    "auto": true,
-    "anime": "僕のヒーローアカデミア THE MOVIE ワールド ヒーローズ ミッション ≪旅立ち≫",
-    "reading": "ぼくのひーろーあかでみあ THE MOVIE わーるど ひーろーず みっしょん ≪たびだち≫"
   }
 ]
