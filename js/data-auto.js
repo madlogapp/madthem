@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_10at10Yr_0M",
+    "title": "【#ハイキュー⠀】#ゴミ捨て場の決戦!!SPYAIR／オレンジ／MAD@ryo45541",
+    "author": "Ryo pen",
+    "type": "single",
+    "genres": [
+      "ロック"
+    ],
+    "youtubeId": "10at10Yr_0M",
+    "duration": "2:32",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Ryo pen）。",
+    "tags": [
+      "自動取得",
+      "ハイキュー!!"
+    ],
+    "auto": true,
+    "anime": "ハイキュー!!",
+    "reading": "はいきゅー!!"
+  },
+  {
     "id": "auto_LAwEXhJMgXA",
     "title": "【MAD】Fate/stay night [Unlimited Blade Works] × IMAGINARY LIKE THE JUSTICE",
     "author": "List",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "東京リベンジャーズ",
     "reading": "とうきょうりべんじゃーず"
-  },
-  {
-    "id": "auto_lBW667hDSsA",
-    "title": "[MAD] 四月は君の嘘×あの夢をなぞって　Your lie in April　[君嘘] [YOASOBI]",
-    "author": "渡邉麟爾",
-    "type": "single",
-    "genres": [
-      "J-POP"
-    ],
-    "youtubeId": "lBW667hDSsA",
-    "duration": "4:01",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（渡邉麟爾）。",
-    "tags": [
-      "自動取得",
-      "四月は君の嘘"
-    ],
-    "auto": true,
-    "anime": "四月は君の嘘",
-    "reading": "しがつはくんのうそ"
   }
 ];
 
