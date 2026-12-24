@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_7WXIvS7VAkc",
+    "title": "進撃の巨人 x INMU KING",
+    "author": "Ararasette",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "7WXIvS7VAkc",
+    "duration": "4:09",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Ararasette）。",
+    "tags": [
+      "自動取得",
+      "進撃の巨人"
+    ],
+    "auto": true,
+    "anime": "進撃の巨人",
+    "reading": "しんげきのきょじん"
+  },
+  {
     "id": "auto_10at10Yr_0M",
     "title": "【#ハイキュー⠀】#ゴミ捨て場の決戦!!SPYAIR／オレンジ／MAD@ryo45541",
     "author": "Ryo pen",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "テニスの王子様",
     "reading": "てにすのおうじさま"
-  },
-  {
-    "id": "auto_fCwZs9Eld70",
-    "title": "【MAD】東京リベンジャーズ/白日【高画質】【東京リベンジャーズ】【白日/King Gnu】",
-    "author": "ねむねこ【MAD】",
-    "type": "single",
-    "genres": [
-      "ロック"
-    ],
-    "youtubeId": "fCwZs9Eld70",
-    "duration": "4:40",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（ねむねこ【MAD】）。",
-    "tags": [
-      "自動取得",
-      "東京リベンジャーズ"
-    ],
-    "auto": true,
-    "anime": "東京リベンジャーズ",
-    "reading": "とうきょうりべんじゃーず"
   }
 ];
 
