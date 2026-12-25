@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_GkMVx5ibPNA",
+    "title": "【MAD】　夜に駆ける×NARUTO　うちは一族",
+    "author": "music",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "GkMVx5ibPNA",
+    "duration": "4:19",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（music）。",
+    "tags": [
+      "自動取得",
+      "夜に駆ける"
+    ],
+    "auto": true,
+    "anime": "夜に駆ける",
+    "reading": "よるにかける"
+  },
+  {
     "id": "auto_XmsKmq4YQXQ",
     "title": "【MAD】このすば×Flash!!!",
     "author": "Katsuki",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "鬼滅の刃",
     "reading": "おにほろのは"
-  },
-  {
-    "id": "auto_6bu2tr8HztY",
-    "title": "【MAD】聲の形「DREAM」",
-    "author": "キャMAD陰",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "6bu2tr8HztY",
-    "duration": "4:48",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（キャMAD陰）。",
-    "tags": [
-      "自動取得",
-      "聲の形"
-    ],
-    "auto": true,
-    "anime": "聲の形",
-    "reading": "こえのかたち"
   }
 ];
 
