@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto__TyEAdjpbAA",
+    "title": "【MAD/AMV】機動戦士ガンダム 鉄血のオルフェンズ | 三日月・オーガス バルバトスル「ミカヅキ - 黒音さや」(日本語CC字幕歌詞)",
+    "author": "A.T. TAKEMURA",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "_TyEAdjpbAA",
+    "duration": "4:17",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（A.T. TAKEMURA）。",
+    "tags": [
+      "自動取得",
+      "機動戦士ガンダム 鉄血のオルフェンズ"
+    ],
+    "auto": true,
+    "anime": "機動戦士ガンダム 鉄血のオルフェンズ",
+    "reading": "きどうせんしがんだむ てっけつのおるふぇんず"
+  },
+  {
     "id": "auto_GkMVx5ibPNA",
     "title": "【MAD】　夜に駆ける×NARUTO　うちは一族",
     "author": "music",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "SPY×FAMILY",
     "reading": "SPY×FAMILY"
-  },
-  {
-    "id": "auto_9bi5Psu1BPQ",
-    "title": "【鬼滅の刃】囮囚(ばけもの)【MAD/AMV】 #anime #鬼滅の刃 #demonslayer",
-    "author": "ぴからら",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "9bi5Psu1BPQ",
-    "duration": "3:32",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（ぴからら）。",
-    "tags": [
-      "自動取得",
-      "鬼滅の刃"
-    ],
-    "auto": true,
-    "anime": "鬼滅の刃",
-    "reading": "おにほろのは"
   }
 ];
 
