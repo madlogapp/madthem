@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_XmsKmq4YQXQ",
+    "title": "【MAD】このすば×Flash!!!",
+    "author": "Katsuki",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "XmsKmq4YQXQ",
+    "duration": "2:45",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Katsuki）。",
+    "tags": [
+      "自動取得",
+      "この素晴らしい世界に祝福を！紅伝説"
+    ],
+    "auto": true,
+    "anime": "この素晴らしい世界に祝福を！紅伝説",
+    "reading": "このすばらしいせかいにしゅくふくを！くれないでんせつ"
+  },
+  {
     "id": "auto_7WXIvS7VAkc",
     "title": "進撃の巨人 x INMU KING",
     "author": "Ararasette",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "聲の形",
     "reading": "こえのかたち"
-  },
-  {
-    "id": "auto_9F7leo1_Lho",
-    "title": "【テニスの王子様】オープニングテーマ「抱えたキセキ（オープニングサイズ）」青酢",
-    "author": "忍堤",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "9F7leo1_Lho",
-    "duration": "1:16",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（忍堤）。",
-    "tags": [
-      "自動取得",
-      "テニスの王子様"
-    ],
-    "auto": true,
-    "anime": "テニスの王子様",
-    "reading": "てにすのおうじさま"
   }
 ]
