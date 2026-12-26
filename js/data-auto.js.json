@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_kK8Jnsed8fQ",
+    "title": "【MAD】 PSYCHO-PASS サイコパス / Rise",
+    "author": "Mio0115MMQver2",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "kK8Jnsed8fQ",
+    "duration": "3:08",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Mio0115MMQver2）。",
+    "tags": [
+      "自動取得",
+      "PSYCHO-PASS サイコパス"
+    ],
+    "auto": true,
+    "anime": "PSYCHO-PASS サイコパス",
+    "reading": "PSYCHO-PASS さいこぱす"
+  },
+  {
     "id": "auto_yzLQBoxeCo0",
     "title": "【MAD/AMV】鬼滅の刃×LISA 残酷な夜に輝け",
     "author": "めんくりMAD",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "七つの大罪",
     "reading": "ななつのたいざい"
-  },
-  {
-    "id": "auto_TCkAQs93kss",
-    "title": "【MAD】鬼滅の刃 × 命に嫌われている /まふまふ 累 Demon Slayer AMV",
-    "author": "Kirito Animre",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "TCkAQs93kss",
-    "duration": "4:34",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Kirito Animre）。",
-    "tags": [
-      "自動取得",
-      "鬼滅の刃"
-    ],
-    "auto": true,
-    "anime": "鬼滅の刃",
-    "reading": "おにほろのは"
   }
 ]
