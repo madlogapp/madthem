@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_yzLQBoxeCo0",
+    "title": "【MAD/AMV】鬼滅の刃×LISA 残酷な夜に輝け",
+    "author": "めんくりMAD",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "yzLQBoxeCo0",
+    "duration": "6:17",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（めんくりMAD）。",
+    "tags": [
+      "自動取得",
+      "鬼滅の刃"
+    ],
+    "auto": true,
+    "anime": "鬼滅の刃",
+    "reading": "おにほろのは"
+  },
+  {
     "id": "auto_EP0SELVtsJQ",
     "title": "【mad】聲の形×点猫の唄",
     "author": "たこ焼きの塊",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "鬼滅の刃",
     "reading": "おにほろのは"
-  },
-  {
-    "id": "auto_pon4S859jjQ",
-    "title": "【MAD】ワンパンマン×不可逆リプレイス",
-    "author": "いろはす",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "pon4S859jjQ",
-    "duration": "3:51",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（いろはす）。",
-    "tags": [
-      "自動取得",
-      "ワンパンマン"
-    ],
-    "auto": true,
-    "anime": "ワンパンマン",
-    "reading": "わんぱんまん"
   }
 ];
 
