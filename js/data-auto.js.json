@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_JJBGbe1Sv48",
+    "title": "『進撃の巨人』エレン＆リヴァイが肌トラブルを駆逐！？名シーンとコラボ　「ウーノ」オールインワンシリーズ×「進撃の巨人」コラボWeb動画公開",
+    "author": "oricon",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "JJBGbe1Sv48",
+    "duration": "2:06",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（oricon）。",
+    "tags": [
+      "自動取得",
+      "進撃の巨人"
+    ],
+    "auto": true,
+    "anime": "進撃の巨人",
+    "reading": "しんげきのきょじん"
+  },
+  {
     "id": "auto_b2HhAMGUQKU",
     "title": "【 MAD】七つの大罪×空に歌えば",
     "author": "TADA",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "幼女戦記",
     "reading": "ようじょせんき"
-  },
-  {
-    "id": "auto_ZEJcG6Qv51w",
-    "title": "【MAD】【推しの子】兄妹のひとりごと",
-    "author": "脳が焼かれた子",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "ZEJcG6Qv51w",
-    "duration": "4:47",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（脳が焼かれた子）。",
-    "tags": [
-      "自動取得",
-      "【推しの子】"
-    ],
-    "auto": true,
-    "anime": "【推しの子】",
-    "reading": "【おしのこ】"
   }
 ]
