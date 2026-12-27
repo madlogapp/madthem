@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_b2HhAMGUQKU",
+    "title": "【 MAD】七つの大罪×空に歌えば",
+    "author": "TADA",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "b2HhAMGUQKU",
+    "duration": "3:37",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（TADA）。",
+    "tags": [
+      "自動取得",
+      "七つの大罪"
+    ],
+    "auto": true,
+    "anime": "七つの大罪",
+    "reading": "ななつのたいざい"
+  },
+  {
     "id": "auto_FfSr1GWSur0",
     "title": "【MAD】七つの大罪×ブリキノダンス",
     "author": "TADA",
@@ -21972,28 +21994,6 @@
     "hot": true,
     "recommended": false,
     "description": "YouTubeから自動取得したアニメMAD（脳が焼かれた子）。",
-    "tags": [
-      "自動取得",
-      "【推しの子】"
-    ],
-    "auto": true,
-    "anime": "【推しの子】",
-    "reading": "【おしのこ】"
-  },
-  {
-    "id": "auto_NVNCgfrlP6U",
-    "title": "【MAD】推しの子×スピカ",
-    "author": "茎わかめ",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "NVNCgfrlP6U",
-    "duration": "2:47",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（茎わかめ）。",
     "tags": [
       "自動取得",
       "【推しの子】"
