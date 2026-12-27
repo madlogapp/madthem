@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_FfSr1GWSur0",
+    "title": "【MAD】七つの大罪×ブリキノダンス",
+    "author": "TADA",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "FfSr1GWSur0",
+    "duration": "3:20",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（TADA）。",
+    "tags": [
+      "自動取得",
+      "七つの大罪"
+    ],
+    "auto": true,
+    "anime": "七つの大罪",
+    "reading": "ななつのたいざい"
+  },
+  {
     "id": "auto_kK8Jnsed8fQ",
     "title": "【MAD】 PSYCHO-PASS サイコパス / Rise",
     "author": "Mio0115MMQver2",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "【推しの子】",
     "reading": "【おしのこ】"
-  },
-  {
-    "id": "auto_t_4Nzg4GfUs",
-    "title": "【七つの大罪】✕【ヒバナ】✕【MAD】",
-    "author": "Aoiかなと",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "t_4Nzg4GfUs",
-    "duration": "3:24",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Aoiかなと）。",
-    "tags": [
-      "自動取得",
-      "七つの大罪"
-    ],
-    "auto": true,
-    "anime": "七つの大罪",
-    "reading": "ななつのたいざい"
   }
 ];
 
