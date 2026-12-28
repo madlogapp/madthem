@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_Gac-ycfIyq4",
+    "title": "【魔法科高校の劣等生】桜（中村悠一）【Mahouka Koukou no Rettousei】Sakura （Yuichi Nakamura）",
+    "author": "音楽広報部",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "Gac-ycfIyq4",
+    "duration": "5:12",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（音楽広報部）。",
+    "tags": [
+      "自動取得",
+      "魔法科高校の劣等生"
+    ],
+    "auto": true,
+    "anime": "魔法科高校の劣等生",
+    "reading": "まほうかこうこうのれっとうせい"
+  },
+  {
     "id": "auto_9V9uA42z4yk",
     "title": "【MAD】鬼滅の刃 ×『群青』YOASOBI［歌詞付き］Demon Slayer 鬼滅の世界観と群青の世界観に寄り添って動画制作しました。",
     "author": "佐々木雲明",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "ホリミヤ",
     "reading": "ほりみや"
-  },
-  {
-    "id": "auto_o-WeMEPXsT0",
-    "title": "【MAD】モノトーン・カラフル【四月は君の嘘】 pitch-1.5",
-    "author": "SuperILLHYHL",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "o-WeMEPXsT0",
-    "duration": "1:58",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（SuperILLHYHL）。",
-    "tags": [
-      "自動取得",
-      "四月は君の嘘"
-    ],
-    "auto": true,
-    "anime": "四月は君の嘘",
-    "reading": "しがつはくんのうそ"
   }
 ]
