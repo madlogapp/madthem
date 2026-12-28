@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto__npaTplj2Mg",
+    "title": "【シャルル MAD】約束のネバーランド【iPhoneのみ】【再投稿】",
+    "author": "ころちゃん",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "_npaTplj2Mg",
+    "duration": "3:49",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（ころちゃん）。",
+    "tags": [
+      "自動取得",
+      "約束のネバーランド"
+    ],
+    "auto": true,
+    "anime": "約束のネバーランド",
+    "reading": "やくそくのねばーらんど"
+  },
+  {
     "id": "auto_JJBGbe1Sv48",
     "title": "『進撃の巨人』エレン＆リヴァイが肌トラブルを駆逐！？名シーンとコラボ　「ウーノ」オールインワンシリーズ×「進撃の巨人」コラボWeb動画公開",
     "author": "oricon",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "コードギアス 奪還のロゼ",
     "reading": "こーどぎあす だっかんのろぜ"
-  },
-  {
-    "id": "auto_rEwX4spiItw",
-    "title": "【MAD】幼女戦記 / 進め！【ロシア軍歌】",
-    "author": "ニート放送局",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "rEwX4spiItw",
-    "duration": "3:25",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（ニート放送局）。",
-    "tags": [
-      "自動取得",
-      "幼女戦記"
-    ],
-    "auto": true,
-    "anime": "幼女戦記",
-    "reading": "ようじょせんき"
   }
 ]
