@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_9V9uA42z4yk",
+    "title": "【MAD】鬼滅の刃 ×『群青』YOASOBI［歌詞付き］Demon Slayer 鬼滅の世界観と群青の世界観に寄り添って動画制作しました。",
+    "author": "佐々木雲明",
+    "type": "single",
+    "genres": [
+      "J-POP"
+    ],
+    "youtubeId": "9V9uA42z4yk",
+    "duration": "4:04",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（佐々木雲明）。",
+    "tags": [
+      "自動取得",
+      "鬼滅の刃"
+    ],
+    "auto": true,
+    "anime": "鬼滅の刃",
+    "reading": "おにほろのは"
+  },
+  {
     "id": "auto__npaTplj2Mg",
     "title": "【シャルル MAD】約束のネバーランド【iPhoneのみ】【再投稿】",
     "author": "ころちゃん",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "四月は君の嘘",
     "reading": "しがつはくんのうそ"
-  },
-  {
-    "id": "auto_5Q5oB2DhMgI",
-    "title": "【MAD】コードギアス　「従順なルルーシュ」",
-    "author": "rinsaku122",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "5Q5oB2DhMgI",
-    "duration": "2:34",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（rinsaku122）。",
-    "tags": [
-      "自動取得",
-      "コードギアス 奪還のロゼ"
-    ],
-    "auto": true,
-    "anime": "コードギアス 奪還のロゼ",
-    "reading": "こーどぎあす だっかんのろぜ"
   }
 ];
 
