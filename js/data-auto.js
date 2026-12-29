@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_7nOEQE7oqoY",
+    "title": "とある魔術の禁書目録 【確かな絆信じて】 【MAD】",
+    "author": "島隼人",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "7nOEQE7oqoY",
+    "duration": "4:22",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（島隼人）。",
+    "tags": [
+      "自動取得",
+      "とある魔術の禁書目録"
+    ],
+    "auto": true,
+    "anime": "とある魔術の禁書目録",
+    "reading": "とあるまじゅつのきんしょもくろく"
+  },
+  {
     "id": "auto_33PlYrrz9ws",
     "title": "【MAD・AMV】進撃の巨人 × 暁の鎮魂歌 歌詞付き　~Attack on Titan~",
     "author": "ハルホ /Haruho",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "傷物語 -こよみヴァンプ-",
     "reading": "きずものご -こよみゔぁんぷ-"
-  },
-  {
-    "id": "auto_WqmzD8Ehqyg",
-    "title": "[One Piece Stampede the Movie] x [Hibana] | Anime MAD | Stampede | AMV",
-    "author": "Anime & Manga lab.",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "WqmzD8Ehqyg",
-    "duration": "3:42",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Anime & Manga lab.）。",
-    "tags": [
-      "自動取得",
-      "火花散ル"
-    ],
-    "auto": true,
-    "anime": "火花散ル",
-    "reading": "ひばなさんる"
   }
 ];
 
