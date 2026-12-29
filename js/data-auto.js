@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_33PlYrrz9ws",
+    "title": "【MAD・AMV】進撃の巨人 × 暁の鎮魂歌 歌詞付き　~Attack on Titan~",
+    "author": "ハルホ /Haruho",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "33PlYrrz9ws",
+    "duration": "3:58",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（ハルホ /Haruho）。",
+    "tags": [
+      "自動取得",
+      "進撃の巨人"
+    ],
+    "auto": true,
+    "anime": "進撃の巨人",
+    "reading": "しんげきのきょじん"
+  },
+  {
     "id": "auto_Gac-ycfIyq4",
     "title": "【魔法科高校の劣等生】桜（中村悠一）【Mahouka Koukou no Rettousei】Sakura （Yuichi Nakamura）",
     "author": "音楽広報部",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "火花散ル",
     "reading": "ひばなさんる"
-  },
-  {
-    "id": "auto_Sv-RCNDkm6I",
-    "title": "[MAD]ホリミヤ×我逢人",
-    "author": "玉堕たまだ",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "Sv-RCNDkm6I",
-    "duration": "3:18",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（玉堕たまだ）。",
-    "tags": [
-      "自動取得",
-      "ホリミヤ"
-    ],
-    "auto": true,
-    "anime": "ホリミヤ",
-    "reading": "ほりみや"
   }
 ];
 
