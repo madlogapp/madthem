@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_pb_fwnVamdI",
+    "title": "Scar / Tatsuya Kitani - Music Video (“BLEACH: Thousand Year Blood War” Opening Theme)",
+    "author": "キタニタツヤ / Tatsuya Kitani",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "pb_fwnVamdI",
+    "duration": "4:21",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（キタニタツヤ / Tatsuya Kitani）。",
+    "tags": [
+      "自動取得",
+      "人魚の傷"
+    ],
+    "auto": true,
+    "anime": "人魚の傷",
+    "reading": "にんぎょのきず"
+  },
+  {
     "id": "auto_7nOEQE7oqoY",
     "title": "とある魔術の禁書目録 【確かな絆信じて】 【MAD】",
     "author": "島隼人",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "盾の勇者の成り上がり",
     "reading": "たてのゆうしゃのなりあがり"
-  },
-  {
-    "id": "auto_9rIYx_JGahk",
-    "title": "【ヴァンパイア】傷物語　MAD",
-    "author": "taba",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "9rIYx_JGahk",
-    "duration": "2:59",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（taba）。",
-    "tags": [
-      "自動取得",
-      "傷物語 -こよみヴァンプ-"
-    ],
-    "auto": true,
-    "anime": "傷物語 -こよみヴァンプ-",
-    "reading": "きずものご -こよみゔぁんぷ-"
   }
 ];
 
