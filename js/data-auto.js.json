@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_CtnfxwueQ7Y",
+    "title": "【MAD】アイネクライネ【聲の形】",
+    "author": "Umy",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "CtnfxwueQ7Y",
+    "duration": "2:07",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Umy）。",
+    "tags": [
+      "自動取得",
+      "アイネクライネ"
+    ],
+    "auto": true,
+    "anime": "アイネクライネ",
+    "reading": "あいねくらいね"
+  },
+  {
     "id": "auto_pb_fwnVamdI",
     "title": "Scar / Tatsuya Kitani - Music Video (“BLEACH: Thousand Year Blood War” Opening Theme)",
     "author": "キタニタツヤ / Tatsuya Kitani",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "HELLSING",
     "reading": "HELLSING"
-  },
-  {
-    "id": "auto_QnGKo883nHM",
-    "title": "【MAD】盾の勇者の成り上がり × Clattanoia ShortVersion【オーバーロードOP】",
-    "author": "シェル【MAD】",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "QnGKo883nHM",
-    "duration": "1:32",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（シェル【MAD】）。",
-    "tags": [
-      "自動取得",
-      "盾の勇者の成り上がり"
-    ],
-    "auto": true,
-    "anime": "盾の勇者の成り上がり",
-    "reading": "たてのゆうしゃのなりあがり"
   }
 ]
