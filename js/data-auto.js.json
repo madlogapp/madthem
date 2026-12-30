@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_DDXU0vhIMwc",
+    "title": "アイ / ay - 星野アイ 【推しの子フォニイ音mad】",
+    "author": "isharuno",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "DDXU0vhIMwc",
+    "duration": "1:32",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（isharuno）。",
+    "tags": [
+      "自動取得",
+      "アイ・シティ"
+    ],
+    "auto": true,
+    "anime": "アイ・シティ",
+    "reading": "あい・してぃ"
+  },
+  {
     "id": "auto_7CilCdrR4AM",
     "title": "【MAD】外伝ヴァイオレット・エヴァーガーデン『みちしるべ』茅原実里",
     "author": "えみな",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "葬送のフリーレン",
     "reading": "そうそうのふりーれん"
-  },
-  {
-    "id": "auto_l-Ibs7jna2Q",
-    "title": "5 centimeters per second~[ AMV]~ Someone you loved",
-    "author": "Rezt Amv",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "l-Ibs7jna2Q",
-    "duration": "2:41",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Rezt Amv）。",
-    "tags": [
-      "自動取得",
-      "秒速５センチメートル"
-    ],
-    "auto": true,
-    "anime": "秒速５センチメートル",
-    "reading": "びょうそく５せんちめーとる"
   }
 ]
