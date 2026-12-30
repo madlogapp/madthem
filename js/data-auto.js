@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_7CilCdrR4AM",
+    "title": "【MAD】外伝ヴァイオレット・エヴァーガーデン『みちしるべ』茅原実里",
+    "author": "えみな",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "7CilCdrR4AM",
+    "duration": "4:46",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（えみな）。",
+    "tags": [
+      "自動取得",
+      "名探偵コナン 100万ドルの五稜星(みちしるべ)"
+    ],
+    "auto": true,
+    "anime": "名探偵コナン 100万ドルの五稜星(みちしるべ)",
+    "reading": "めいたんていこなん 100まんどるのごりょうほし(みちしるべ)"
+  },
+  {
     "id": "auto_CtnfxwueQ7Y",
     "title": "【MAD】アイネクライネ【聲の形】",
     "author": "Umy",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "秒速５センチメートル",
     "reading": "びょうそく５せんちめーとる"
-  },
-  {
-    "id": "auto_XQ_6CKaRA7g",
-    "title": "ヘルシング×弱虫ペダル×マキバオー",
-    "author": "大矢 誠",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "XQ_6CKaRA7g",
-    "duration": "3:48",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（大矢 誠）。",
-    "tags": [
-      "自動取得",
-      "HELLSING"
-    ],
-    "auto": true,
-    "anime": "HELLSING",
-    "reading": "HELLSING"
   }
 ];
 
