@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_ro8aPUETpzI",
+    "title": "【MAD】葬送のフリーレン×優しさの理由（ChouCho）",
+    "author": "かき丸@スプレーアート",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "ro8aPUETpzI",
+    "duration": "4:14",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（かき丸@スプレーアート）。",
+    "tags": [
+      "自動取得",
+      "葬送のフリーレン"
+    ],
+    "auto": true,
+    "anime": "葬送のフリーレン",
+    "reading": "そうそうのふりーれん"
+  },
+  {
     "id": "auto_YGdjNQtHr1w",
     "title": "【MAD】四月は君の嘘×クリア(NonStopRabbit)",
     "author": "アラコ",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "怪獣８号",
     "reading": "かいじゅう８ごう"
-  },
-  {
-    "id": "auto_SlCw9PErPFQ",
-    "title": "『Tengen Toppa Gurren Lagann』 - Happily Ever After／中川翔子",
-    "author": "Hy W",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "SlCw9PErPFQ",
-    "duration": "3:27",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Hy W）。",
-    "tags": [
-      "自動取得",
-      "天元突破グレンラガン"
-    ],
-    "auto": true,
-    "anime": "天元突破グレンラガン",
-    "reading": "てんげんとっぱぐれんらがん"
   }
 ];
 
