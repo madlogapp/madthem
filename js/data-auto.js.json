@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_YGdjNQtHr1w",
+    "title": "【MAD】四月は君の嘘×クリア(NonStopRabbit)",
+    "author": "アラコ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "YGdjNQtHr1w",
+    "duration": "3:37",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（アラコ）。",
+    "tags": [
+      "自動取得",
+      "四月は君の嘘"
+    ],
+    "auto": true,
+    "anime": "四月は君の嘘",
+    "reading": "しがつはくんのうそ"
+  },
+  {
     "id": "auto_8XhH_k0ZG7o",
     "title": "【静止画MAD】somnium【とある魔術の禁書目録】",
     "author": "てんくろ",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "天元突破グレンラガン",
     "reading": "てんげんとっぱぐれんらがん"
-  },
-  {
-    "id": "auto_Z1G80bNb-oQ",
-    "title": "【MAD】及川徹 vs 影山飛雄 ~アトラクトライト~ 【ハイキュー!!】",
-    "author": "【MAD】しぷさん",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "Z1G80bNb-oQ",
-    "duration": "4:33",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（【MAD】しぷさん）。",
-    "tags": [
-      "自動取得",
-      "ハイキュー!!"
-    ],
-    "auto": true,
-    "anime": "ハイキュー!!",
-    "reading": "はいきゅー!!"
   }
 ]
