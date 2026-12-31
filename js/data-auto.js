@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_8XhH_k0ZG7o",
+    "title": "【静止画MAD】somnium【とある魔術の禁書目録】",
+    "author": "てんくろ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "8XhH_k0ZG7o",
+    "duration": "2:56",
+    "year": 2026,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（てんくろ）。",
+    "tags": [
+      "自動取得",
+      "とある魔術の禁書目録"
+    ],
+    "auto": true,
+    "anime": "とある魔術の禁書目録",
+    "reading": "とあるまじゅつのきんしょもくろく"
+  },
+  {
     "id": "auto_DDXU0vhIMwc",
     "title": "アイ / ay - 星野アイ 【推しの子フォニイ音mad】",
     "author": "isharuno",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "ハイキュー!!",
     "reading": "はいきゅー!!"
-  },
-  {
-    "id": "auto_AzgPJPDSUoE",
-    "title": "【MAD/AMV】lulu.『Frieren』Japanese sub",
-    "author": "よるば",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "AzgPJPDSUoE",
-    "duration": "4:31",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（よるば）。",
-    "tags": [
-      "自動取得",
-      "葬送のフリーレン"
-    ],
-    "auto": true,
-    "anime": "葬送のフリーレン",
-    "reading": "そうそうのふりーれん"
   }
 ];
 
