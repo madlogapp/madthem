@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_yujUC1U43mo",
+    "title": "TVアニメ『BLEACH 千年血戦篇-相剋譚-』ノンクレジットエンディングムービー",
+    "author": "アニプレックス チャンネル",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "yujUC1U43mo",
+    "duration": "1:31",
+    "year": 2027,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（アニプレックス チャンネル）。",
+    "tags": [
+      "自動取得",
+      "BLEACH 千年血戦篇-相剋譚-"
+    ],
+    "auto": true,
+    "anime": "BLEACH 千年血戦篇-相剋譚-",
+    "reading": "BLEACH せんねんけっせんへん-そうこくたん-"
+  },
+  {
     "id": "auto_glCj3G0vmJI",
     "title": "【MAD】ハイキュー!! × 僕らまた(SG)【3年生】",
     "author": "Yuna",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "黒子のバスケ",
     "reading": "くろこのばすけ"
-  },
-  {
-    "id": "auto_XnseVYTF8_0",
-    "title": "『ヴァイオレット・エヴァーガーデン』多言語音声クリップ：少佐への手紙",
-    "author": "Netflix Anime",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "XnseVYTF8_0",
-    "duration": "3:18",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（Netflix Anime）。",
-    "tags": [
-      "自動取得",
-      "ヴァイオレット・エヴァーガーデン"
-    ],
-    "auto": true,
-    "anime": "ヴァイオレット・エヴァーガーデン",
-    "reading": "ゔぁいおれっと・えゔぁーがーでん"
   }
 ]
