@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_BWMmzj-vBv4",
+    "title": "聲の形MAD",
+    "author": "しゅしゅ",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "BWMmzj-vBv4",
+    "duration": "3:54",
+    "year": 2027,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（しゅしゅ）。",
+    "tags": [
+      "自動取得",
+      "聲の形"
+    ],
+    "auto": true,
+    "anime": "聲の形",
+    "reading": "こえのかたち"
+  },
+  {
     "id": "auto_yujUC1U43mo",
     "title": "TVアニメ『BLEACH 千年血戦篇-相剋譚-』ノンクレジットエンディングムービー",
     "author": "アニプレックス チャンネル",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "葬送のフリーレン",
     "reading": "そうそうのふりーれん"
-  },
-  {
-    "id": "auto_5adD36LfWSM",
-    "title": "【黒子のバスケ】気分上々【MAD】",
-    "author": "ci ru",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "5adD36LfWSM",
-    "duration": "3:27",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（ci ru）。",
-    "tags": [
-      "自動取得",
-      "黒子のバスケ"
-    ],
-    "auto": true,
-    "anime": "黒子のバスケ",
-    "reading": "くろこのばすけ"
   }
 ]
