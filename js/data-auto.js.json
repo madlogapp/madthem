@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_glCj3G0vmJI",
+    "title": "【MAD】ハイキュー!! × 僕らまた(SG)【3年生】",
+    "author": "Yuna",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "glCj3G0vmJI",
+    "duration": "3:17",
+    "year": 2027,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Yuna）。",
+    "tags": [
+      "自動取得",
+      "ハイキュー!!"
+    ],
+    "auto": true,
+    "anime": "ハイキュー!!",
+    "reading": "はいきゅー!!"
+  },
+  {
     "id": "auto_ro8aPUETpzI",
     "title": "【MAD】葬送のフリーレン×優しさの理由（ChouCho）",
     "author": "かき丸@スプレーアート",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "ヴァイオレット・エヴァーガーデン",
     "reading": "ゔぁいおれっと・えゔぁーがーでん"
-  },
-  {
-    "id": "auto_DQbKBfx1h3M",
-    "title": "参議院選2025【怪獣】『参。 ―日本の参院選について―』【MAD】",
-    "author": "にっこりまっこり",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "DQbKBfx1h3M",
-    "duration": "4:13",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（にっこりまっこり）。",
-    "tags": [
-      "自動取得",
-      "怪獣８号"
-    ],
-    "auto": true,
-    "anime": "怪獣８号",
-    "reading": "かいじゅう８ごう"
   }
 ]
