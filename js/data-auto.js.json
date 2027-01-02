@@ -1,5 +1,27 @@
 [
   {
+    "id": "auto_VVODGFki8N8",
+    "title": "【MAD】コードギアス × 誰かの心臓になれたら",
+    "author": "rascal",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "VVODGFki8N8",
+    "duration": "3:53",
+    "year": 2027,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（rascal）。",
+    "tags": [
+      "自動取得",
+      "コードギアス 奪還のロゼ"
+    ],
+    "auto": true,
+    "anime": "コードギアス 奪還のロゼ",
+    "reading": "こーどぎあす だっかんのろぜ"
+  },
+  {
     "id": "auto_BWMmzj-vBv4",
     "title": "聲の形MAD",
     "author": "しゅしゅ",
@@ -21979,27 +22001,5 @@
     "auto": true,
     "anime": "約束のネバーランド",
     "reading": "やくそくのねばーらんど"
-  },
-  {
-    "id": "auto_iqsnJJK8GA4",
-    "title": "『葬送のフリーレン』ノンクレジットOP(第2クール)／OPテーマ：ヨルシカ「晴る」",
-    "author": "TOHO animation チャンネル",
-    "type": "single",
-    "genres": [
-      "ロック"
-    ],
-    "youtubeId": "iqsnJJK8GA4",
-    "duration": "1:34",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（TOHO animation チャンネル）。",
-    "tags": [
-      "自動取得",
-      "葬送のフリーレン"
-    ],
-    "auto": true,
-    "anime": "葬送のフリーレン",
-    "reading": "そうそうのふりーれん"
   }
 ]
