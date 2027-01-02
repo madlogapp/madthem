@@ -2,6 +2,28 @@
    手動編集しないこと（次回更新で上書きされます）。 */
 const MAD_AUTO = [
   {
+    "id": "auto_oFONuySa_vk",
+    "title": "【舞い落ちる花びら】ヴァイオレット・エヴァーガーデン【MAD】",
+    "author": "Kito",
+    "type": "single",
+    "genres": [
+      "アニソン"
+    ],
+    "youtubeId": "oFONuySa_vk",
+    "duration": "3:32",
+    "year": 2027,
+    "hot": true,
+    "recommended": false,
+    "description": "YouTubeから自動取得したアニメMAD（Kito）。",
+    "tags": [
+      "自動取得",
+      "ヴァイオレット・エヴァーガーデン"
+    ],
+    "auto": true,
+    "anime": "ヴァイオレット・エヴァーガーデン",
+    "reading": "ゔぁいおれっと・えゔぁーがーでん"
+  },
+  {
     "id": "auto_VVODGFki8N8",
     "title": "【MAD】コードギアス × 誰かの心臓になれたら",
     "author": "rascal",
@@ -21981,28 +22003,6 @@ const MAD_AUTO = [
     "auto": true,
     "anime": "スパイ教室",
     "reading": "すぱいきょうしつ"
-  },
-  {
-    "id": "auto_khfj4yyiP0Y",
-    "title": "約束のネバーランド「MAD」「正しくなれない」",
-    "author": "hamon511",
-    "type": "single",
-    "genres": [
-      "アニソン"
-    ],
-    "youtubeId": "khfj4yyiP0Y",
-    "duration": "1:37",
-    "year": 2026,
-    "hot": true,
-    "recommended": false,
-    "description": "YouTubeから自動取得したアニメMAD（hamon511）。",
-    "tags": [
-      "自動取得",
-      "約束のネバーランド"
-    ],
-    "auto": true,
-    "anime": "約束のネバーランド",
-    "reading": "やくそくのねばーらんど"
   }
 ];
 
